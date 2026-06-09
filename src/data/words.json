@@ -1,0 +1,7118 @@
+[
+  {
+    "id": "T01-001",
+    "word": "abide by",
+    "type": "v",
+    "pronunciation": "/əˈbaɪd baɪ/",
+    "meaning": "tuân thủ, tuân theo",
+    "example": "The two parties agreed to abide by the judge's decision.",
+    "synonyms": [
+      "comply with",
+      "conform to",
+      "adhere to"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-002",
+    "word": "agreement",
+    "type": "n",
+    "pronunciation": "/əˈɡriːmənt/",
+    "meaning": "hợp đồng, sự thỏa thuận",
+    "example": "According to the agreement, the caterer will also supply the flowers for the event.",
+    "synonyms": [
+      "contract",
+      "deal",
+      "understanding",
+      "mutual arrangement"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-003",
+    "word": "assurance",
+    "type": "n",
+    "pronunciation": "/əˈʃʊərəns/",
+    "meaning": "sự đảm bảo, sự quả quyết, sự tự tin",
+    "example": "The sales associate gave his assurance that the missing keyboard would be replaced the next day.",
+    "synonyms": [
+      "guarantee",
+      "certainty",
+      "pledge",
+      "confidence"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-004",
+    "word": "cancellation",
+    "type": "n",
+    "pronunciation": "/ˌkænsəˈleɪʃn/",
+    "meaning": "sự hủy bỏ",
+    "example": "The cancellation of her flight caused her problems for the rest of the week.",
+    "synonyms": [
+      "annulment",
+      "calling off",
+      "revocation",
+      "stopping"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-005",
+    "word": "determine",
+    "type": "v",
+    "pronunciation": "/dɪˈtɜːrmɪn/",
+    "meaning": "quyết định, xác định, tìm ra",
+    "example": "After reading the contract, I was still unable to determine if our company was liable for back wages.",
+    "synonyms": [
+      "decide",
+      "conclude",
+      "resolve",
+      "find out",
+      "influence"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-006",
+    "word": "engage",
+    "type": "v",
+    "pronunciation": "/ɪnˈɡeɪdʒ/",
+    "meaning": "tham gia, cam kết, thu hút",
+    "example": "Before engaging in a new business, it is important to do thorough research.",
+    "synonyms": [
+      "participate",
+      "involve",
+      "take part in"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-007",
+    "word": "establish",
+    "type": "v",
+    "pronunciation": "/ɪˈstæblɪʃ/",
+    "meaning": "thành lập, thiết lập, tạo dựng uy tín",
+    "example": "Through her many books and interviews, Dr. Wan established herself as an authority on conflict resolution.",
+    "synonyms": [
+      "institute permanently",
+      "bring about",
+      "set up",
+      "found"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-008",
+    "word": "obligate",
+    "type": "v",
+    "pronunciation": "/ˈɒblɪɡeɪt/",
+    "meaning": "bắt buộc, ép buộc (về pháp lý hoặc đạo đức)",
+    "example": "The contractor was obligated by the contract to work 40 hours a week.",
+    "synonyms": [
+      "bind legally",
+      "bind morally",
+      "compel",
+      "require"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-009",
+    "word": "party",
+    "type": "n",
+    "pronunciation": "/ˈpɑːti/",
+    "meaning": "bên (tham gia ký kết, tranh chấp hoặc thỏa thuận pháp lý)",
+    "example": "The parties agreed to a settlement in their contract dispute.",
+    "synonyms": [
+      "person participating",
+      "group participating"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-010",
+    "word": "provision",
+    "type": "n",
+    "pronunciation": "/prəˈvɪʒn/",
+    "meaning": "điều khoản, sự dự phòng, sự cung cấp",
+    "example": "The father made provisions for his children through his will.",
+    "synonyms": [
+      "measure taken beforehand",
+      "stipulation",
+      "clause"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-011",
+    "word": "resolve",
+    "type": "v, n",
+    "pronunciation": "/rɪˈzɒlv/",
+    "meaning": "giải quyết (v); sự kiên định, sự tuyên án (n)",
+    "example": "The mediator was able to resolve the problem to everyone's satisfaction.",
+    "synonyms": [
+      "deal with successfully",
+      "declare",
+      "conviction",
+      "settle"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T01-012",
+    "word": "specific",
+    "type": "adj",
+    "pronunciation": "/spəˈsɪfɪk/",
+    "meaning": "cụ thể, đặc trưng, rõ ràng",
+    "example": "The customer's specific complaint was not addressed in his e-mail.",
+    "synonyms": [
+      "particular",
+      "definite",
+      "precise"
+    ],
+    "topicId": "T01",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-001",
+    "word": "attract",
+    "type": "v",
+    "pronunciation": "/əˈtrækt/",
+    "meaning": "thu hút, lôi cuốn, hấp dẫn",
+    "example": "The new advertising campaign failed to attract many new customers.",
+    "synonyms": [
+      "draw to",
+      "allure",
+      "appeal to"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-002",
+    "word": "consume",
+    "type": "v",
+    "pronunciation": "/kənˈsjuːm/",
+    "meaning": "tiêu thụ, tiêu dùng, sử dụng hết",
+    "example": "The printer consumes more toner than we expected.",
+    "synonyms": [
+      "absorb",
+      "use up",
+      "expend"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-003",
+    "word": "convince",
+    "type": "v",
+    "pronunciation": "/kənˈvɪns/",
+    "meaning": "thuyết phục",
+    "example": "The salesman convinced me that his product was the best on the market.",
+    "synonyms": [
+      "persuade",
+      "assure",
+      "satisfy"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-004",
+    "word": "current",
+    "type": "adj",
+    "pronunciation": "/ˈkʌrənt/",
+    "meaning": "hiện tại, hiện hành, đang lưu hành",
+    "example": "We are satisfied with our current supplier and have no plans to change.",
+    "synonyms": [
+      "present",
+      "contemporary",
+      "up-to-date"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-005",
+    "word": "declare",
+    "type": "v",
+    "pronunciation": "/dɪˈkleə(r)/",
+    "meaning": "tuyên bố, công bố, khai báo",
+    "example": "The company declared a profit for the third consecutive quarter.",
+    "synonyms": [
+      "announce",
+      "state formally",
+      "proclaim"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-006",
+    "word": "determine",
+    "type": "v",
+    "pronunciation": "/dɪˈtɜːmɪn/",
+    "meaning": "quyết định, định đoạt, tìm ra",
+    "example": "Market research will help determine whether there is a demand for the product.",
+    "synonyms": [
+      "decide",
+      "influence",
+      "establish"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-007",
+    "word": "excitement",
+    "type": "n",
+    "pronunciation": "/ɪkˈsaɪtmənt/",
+    "meaning": "sự hào hứng, sự kích động, sự nhộn nhịp",
+    "example": "The launch of the new smartphone created a lot of excitement among tech fans.",
+    "synonyms": [
+      "enthusiasm",
+      "thrill",
+      "animation"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-008",
+    "word": "inspiration",
+    "type": "n",
+    "pronunciation": "/ˌɪnspəˈreɪʃn/",
+    "meaning": "nguồn cảm hứng, sự truyền cảm hứng",
+    "example": "The designer found inspiration for the campaign in traditional artwork.",
+    "synonyms": [
+      "creativity",
+      "stimulation",
+      "influence"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-009",
+    "word": "market",
+    "type": "v, n",
+    "pronunciation": "/ˈmɑːkɪt/",
+    "meaning": "thị trường (n); tiếp thị, bán (v)",
+    "example": "The company plans to market its new organic products overseas.",
+    "synonyms": [
+      "promote",
+      "sell",
+      "demand",
+      "trade"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-010",
+    "word": "persuade",
+    "type": "v",
+    "pronunciation": "/pəˈsweɪd/",
+    "meaning": "thuyết phục, làm cho tin",
+    "example": "We could not persuade them to sign the marketing contract.",
+    "synonyms": [
+      "convince",
+      "induce",
+      "win over"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-011",
+    "word": "productive",
+    "type": "adj",
+    "pronunciation": "/prəˈdʌktɪv/",
+    "meaning": "năng suất, sản xuất nhiều, có hiệu quả",
+    "example": "The marketing team had a highly productive meeting and generated many ideas.",
+    "synonyms": [
+      "fruitful",
+      "efficient",
+      "prolific"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T02-012",
+    "word": "satisfaction",
+    "type": "n",
+    "pronunciation": "/ˌsætɪsˈfækʃn/",
+    "meaning": "sự thỏa mãn, sự hài lòng",
+    "example": "Our main goal is to ensure customer satisfaction with our services.",
+    "synonyms": [
+      "contentment",
+      "fulfillment",
+      "pleasure"
+    ],
+    "topicId": "T02",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-001",
+    "word": "characteristic",
+    "type": "adj, n",
+    "pronunciation": "/ˌkærəktəˈrɪstɪk/",
+    "meaning": "đặc tính, đặc điểm (n); mang tính đặc trưng (adj)",
+    "example": "The quality of the components is characteristic of this manufacturer.",
+    "synonyms": [
+      "feature",
+      "trait",
+      "typical quality"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-002",
+    "word": "consequence",
+    "type": "n",
+    "pronunciation": "/ˈkɒnsɪkwəns/",
+    "meaning": "hậu quả, kết quả, hệ quả",
+    "example": "As a consequence of the breach of warranty, the company was fined.",
+    "synonyms": [
+      "result",
+      "outcome",
+      "effect"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-003",
+    "word": "consider",
+    "type": "v",
+    "pronunciation": "/kənˈsɪdə(r)/",
+    "meaning": "xem xét, cân nhắc, suy tính",
+    "example": "You should consider the terms of the warranty before buying the car.",
+    "synonyms": [
+      "think about",
+      "ponder",
+      "examine"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-004",
+    "word": "cover",
+    "type": "v",
+    "pronunciation": "/ˈkʌvə(r)/",
+    "meaning": "che phủ, bao bọc, bảo hiểm/chi trả cho",
+    "example": "Does this extended warranty cover accidental damage to the screen?",
+    "synonyms": [
+      "include",
+      "protect",
+      "insure",
+      "provide for"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-005",
+    "word": "expiration",
+    "type": "n",
+    "pronunciation": "/ˌekspəˈreɪʃn/",
+    "meaning": "sự hết hạn, ngày hết hạn",
+    "example": "Please check the expiration date of the service contract.",
+    "synonyms": [
+      "termination",
+      "end",
+      "expiry"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-006",
+    "word": "frequently",
+    "type": "adv",
+    "pronunciation": "/ˈfriːkwəntli/",
+    "meaning": "thường xuyên, một cách thường gặp",
+    "example": "Customers frequently ask about the details of the return policy.",
+    "synonyms": [
+      "often",
+      "regularly",
+      "repeatedly"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-007",
+    "word": "imply",
+    "type": "v",
+    "pronunciation": "/ɪmˈplaɪ/",
+    "meaning": "ngụ ý, ám chỉ, hàm ý",
+    "example": "The advertisement implies that the product comes with a lifetime guarantee.",
+    "synonyms": [
+      "suggest",
+      "hint",
+      "signify"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-008",
+    "word": "promise",
+    "type": "v, n",
+    "pronunciation": "/ˈprɒmɪs/",
+    "meaning": "hứa, cam đoan (v); lời hứa, sự cam kết (n)",
+    "example": "The company promised to replace any defective parts within 24 hours.",
+    "synonyms": [
+      "pledge",
+      "vow",
+      "guarantee",
+      "assurance"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-009",
+    "word": "protect",
+    "type": "v",
+    "pronunciation": "/prəˈtekt/",
+    "meaning": "bảo vệ, bảo hộ",
+    "example": "A consumer protection law protects buyers from unfair practices.",
+    "synonyms": [
+      "guard",
+      "shield",
+      "defend"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-010",
+    "word": "reputation",
+    "type": "n",
+    "pronunciation": "/ˌrepjuˈteɪʃn/",
+    "meaning": "danh tiếng, uy tín",
+    "example": "The brand has built a strong reputation for reliability and fair warranties.",
+    "synonyms": [
+      "fame",
+      "status",
+      "standing",
+      "character"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-011",
+    "word": "require",
+    "type": "v",
+    "pronunciation": "/rɪˈkwaɪə(r)/",
+    "meaning": "yêu cầu, đòi hỏi",
+    "example": "The law requires all electrical appliances to have at least a one-year warranty.",
+    "synonyms": [
+      "demand",
+      "need",
+      "command"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T03-012",
+    "word": "variety",
+    "type": "n",
+    "pronunciation": "/vəˈraɪəti/",
+    "meaning": "sự đa dạng, nhiều loại khác nhau",
+    "example": "The store offers a wide variety of extended warranty plans.",
+    "synonyms": [
+      "diversity",
+      "assortment",
+      "range"
+    ],
+    "topicId": "T03",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-001",
+    "word": "address",
+    "type": "v, n",
+    "pronunciation": "/əˈdres/",
+    "meaning": "hướng tới, giải quyết (v); địa chỉ, bài diễn văn (n)",
+    "example": "The speaker addressed the audience's concerns about the new business plan.",
+    "synonyms": [
+      "direct to",
+      "deal with",
+      "speech"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-002",
+    "word": "avoid",
+    "type": "v",
+    "pronunciation": "/əˈvɔɪd/",
+    "meaning": "tránh, né tránh",
+    "example": "To avoid dynamic market risks, you should update the plan regularly.",
+    "synonyms": [
+      "stay away from",
+      "shun",
+      "prevent"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-003",
+    "word": "demonstrate",
+    "type": "v",
+    "pronunciation": "/ˈdemənstreɪt/",
+    "meaning": "chứng minh, giải thích, làm rõ",
+    "example": "The charts demonstrate how our profit will grow over the next three years.",
+    "synonyms": [
+      "show clearly",
+      "prove",
+      "explain"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-004",
+    "word": "develop",
+    "type": "v",
+    "pronunciation": "/dɪˈveləp/",
+    "meaning": "phát triển, mở rộng",
+    "example": "The company spent months developing a detailed business plan.",
+    "synonyms": [
+      "grow",
+      "expand",
+      "advance"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-005",
+    "word": "evaluate",
+    "type": "v",
+    "pronunciation": "/ɪˈvæljueɪt/",
+    "meaning": "đánh giá, định giá",
+    "example": "It is important to evaluate your competition before launching a business.",
+    "synonyms": [
+      "assess",
+      "judge",
+      "appraise"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-006",
+    "word": "gather",
+    "type": "v",
+    "pronunciation": "/ˈɡæðə(r)/",
+    "meaning": "tập hợp, thu thập, tụ họp",
+    "example": "We need to gather more information before deciding on our budget.",
+    "synonyms": [
+      "collect",
+      "accumulate",
+      "assemble"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-007",
+    "word": "offer",
+    "type": "v, n",
+    "pronunciation": "/ˈɒfə(r)/",
+    "meaning": "cung cấp, đề nghị (v); lời đề nghị, sự chào hàng (n)",
+    "example": "The consulting firm offers unique solutions for new businesses.",
+    "synonyms": [
+      "propose",
+      "provide",
+      "proposal"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-008",
+    "word": "primarily",
+    "type": "adv",
+    "pronunciation": "/praɪˈmerəli/",
+    "meaning": "chủ yếu, trước hết",
+    "example": "The new marketing strategy is targeted primarily at young adults.",
+    "synonyms": [
+      "chiefly",
+      "mainly",
+      "mostly"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-009",
+    "word": "risk",
+    "type": "n, v",
+    "pronunciation": "/rɪsk/",
+    "meaning": "sự rủi ro, nguy cơ (n); liều mạng, liều (v)",
+    "example": "Starting any new business involves a certain amount of financial risk.",
+    "synonyms": [
+      "danger",
+      "hazard",
+      "chance"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-010",
+    "word": "strategy",
+    "type": "n",
+    "pronunciation": "/ˈstrætədʒi/",
+    "meaning": "chiến lược",
+    "example": "The managers met to discuss the long-term strategy for growth.",
+    "synonyms": [
+      "plan of action",
+      "master plan",
+      "policy"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-011",
+    "word": "strong",
+    "type": "adj",
+    "pronunciation": "/strɒŋ/",
+    "meaning": "mạnh mẽ, bền vững, kiên cố",
+    "example": "A strong business plan is key to securing funding from banks.",
+    "synonyms": [
+      "powerful",
+      "robust",
+      "solid"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T04-012",
+    "word": "substitution",
+    "type": "n",
+    "pronunciation": "/ˌsʌbstɪˈtjuːʃn/",
+    "meaning": "sự thay thế",
+    "example": "There is no substitution for hard work when building a business.",
+    "synonyms": [
+      "replacement",
+      "exchange",
+      "alternative"
+    ],
+    "topicId": "T04",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-001",
+    "word": "accommodate",
+    "type": "v",
+    "pronunciation": "/əˈkɒmədeɪt/",
+    "meaning": "đáp ứng, cung cấp chỗ ở, chứa được",
+    "example": "The conference hall can accommodate up to 500 participants.",
+    "synonyms": [
+      "fit",
+      "provide lodging",
+      "adjust to",
+      "suit"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-002",
+    "word": "arrangement",
+    "type": "n",
+    "pronunciation": "/əˈreɪndʒmənt/",
+    "meaning": "sự sắp xếp, sự thu xếp",
+    "example": "The committee made travel arrangements for the guest speakers.",
+    "synonyms": [
+      "preparation",
+      "plan",
+      "system"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-003",
+    "word": "association",
+    "type": "n",
+    "pronunciation": "/əˌsəʊʃiˈeɪʃn/",
+    "meaning": "hiệp hội, sự liên kết, tổ chức",
+    "example": "The medical association holds its annual conference every October.",
+    "synonyms": [
+      "organization",
+      "society",
+      "alliance"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-004",
+    "word": "attend",
+    "type": "v",
+    "pronunciation": "/əˈtend/",
+    "meaning": "tham dự, có mặt",
+    "example": "More than two hundred people attended the opening ceremony.",
+    "synonyms": [
+      "be present at",
+      "go to"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-005",
+    "word": "get in touch",
+    "type": "v",
+    "pronunciation": "/ɡet ɪn tʌtʃ/",
+    "meaning": "liên lạc, liên hệ với",
+    "example": "Please get in touch with the organizer if you need a projector.",
+    "synonyms": [
+      "contact",
+      "communicate with"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-006",
+    "word": "hold",
+    "type": "v",
+    "pronunciation": "/həʊld/",
+    "meaning": "tổ chức, tiến hành, giữ",
+    "example": "The seminar will be held in the main auditorium.",
+    "synonyms": [
+      "conduct",
+      "organize",
+      "contain"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-007",
+    "word": "location",
+    "type": "n",
+    "pronunciation": "/ləʊˈkeɪʃn/",
+    "meaning": "vị trí, địa điểm",
+    "example": "The hotel is an ideal location for international conferences.",
+    "synonyms": [
+      "place",
+      "site",
+      "venue"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-008",
+    "word": "overcrowded",
+    "type": "adj",
+    "pronunciation": "/ˌəʊvəˈkraʊdɪd/",
+    "meaning": "quá đông nghịt, quá tải",
+    "example": "The presentation room was overcrowded, so some had to stand outside.",
+    "synonyms": [
+      "jammed",
+      "packed",
+      "congested"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-009",
+    "word": "register",
+    "type": "v, n",
+    "pronunciation": "/ˈredʒɪstə(r)/",
+    "meaning": "đăng ký (v); danh sách đăng ký (n)",
+    "example": "You must register online before the deadline to get a discount.",
+    "synonyms": [
+      "sign up",
+      "enroll",
+      "record"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-010",
+    "word": "select",
+    "type": "v, adj",
+    "pronunciation": "/sɪˈlekt/",
+    "meaning": "lựa chọn (v); được tuyển chọn kỹ lưỡng, cao cấp (adj)",
+    "example": "The committee will select the best research paper for the award.",
+    "synonyms": [
+      "choose",
+      "pick out",
+      "choice"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-011",
+    "word": "session",
+    "type": "n",
+    "pronunciation": "/ˈseʃn/",
+    "meaning": "phiên họp, buổi họp, kỳ họp",
+    "example": "The afternoon session will focus on digital marketing trends.",
+    "synonyms": [
+      "meeting",
+      "period",
+      "assembly"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T05-012",
+    "word": "take part in",
+    "type": "v",
+    "pronunciation": "/teɪk pɑːt ɪn/",
+    "meaning": "tham dự, tham gia vào",
+    "example": "We encourage all members to take part in the annual discussion.",
+    "synonyms": [
+      "participate in",
+      "join",
+      "engage in"
+    ],
+    "topicId": "T05",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-001",
+    "word": "access",
+    "type": "v, n",
+    "pronunciation": "/ˈækses/",
+    "meaning": "truy cập, tiếp cận (v); quyền truy cập, lối vào (n)",
+    "example": "You need a password to access the company's secure database.",
+    "synonyms": [
+      "enter",
+      "approach",
+      "admission",
+      "entry"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-002",
+    "word": "allocate",
+    "type": "v",
+    "pronunciation": "/ˈæləkeɪt/",
+    "meaning": "phân bổ, định rõ, cấp cho",
+    "example": "The IT department will allocate a specific amount of storage space to each user.",
+    "synonyms": [
+      "assign",
+      "distribute",
+      "allot"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-003",
+    "word": "compatible",
+    "type": "adj",
+    "pronunciation": "/kəmˈpætəbl/",
+    "meaning": "tương thích, hợp nhau",
+    "example": "This upgraded software application is not compatible with older operating systems.",
+    "synonyms": [
+      "harmonious",
+      "matching",
+      "adaptable"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-004",
+    "word": "delete",
+    "type": "v",
+    "pronunciation": "/dɪˈliːt/",
+    "meaning": "xóa bỏ",
+    "example": "Be careful not to delete any critical system files by mistake.",
+    "synonyms": [
+      "erase",
+      "remove",
+      "wipe out"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-005",
+    "word": "display",
+    "type": "v, n",
+    "pronunciation": "/dɪˈspleɪ/",
+    "meaning": "hiển thị, trưng bày (v); màn hình, sự trưng bày (n)",
+    "example": "The monitor will display an error message if the connection fails.",
+    "synonyms": [
+      "show",
+      "exhibit",
+      "exhibition"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-006",
+    "word": "duplicate",
+    "type": "v, n, adj",
+    "pronunciation": "/ˈdjuːplɪkeɪt/",
+    "meaning": "sao chép, nhân bản (v); bản sao (n); sao giống hệt (adj)",
+    "example": "Please duplicate this file before making any major modifications.",
+    "synonyms": [
+      "copy",
+      "replicate",
+      "clone"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-007",
+    "word": "failure",
+    "type": "n",
+    "pronunciation": "/ˈfeɪljə(r)/",
+    "meaning": "sự thất bại, sự hỏng hóc, sự cố",
+    "example": "A sudden power failure caused the entire local network to shut down.",
+    "synonyms": [
+      "breakdown",
+      "malfunction",
+      "unsuccessful attempt"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-008",
+    "word": "figure out",
+    "type": "v",
+    "pronunciation": "/ˈfɪɡə aʊt/",
+    "meaning": "tìm hiểu, luận ra, giải quyết được",
+    "example": "It took me an hour to figure out how to install the new network printer.",
+    "synonyms": [
+      "understand",
+      "solve",
+      "work out"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-009",
+    "word": "ignore",
+    "type": "v",
+    "pronunciation": "/ɪɡˈnɔː(r)/",
+    "meaning": "bỏ qua, lờ đi",
+    "example": "You should not ignore the system security warnings displayed on your screen.",
+    "synonyms": [
+      "disregard",
+      "overlook",
+      "pay no attention to"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-010",
+    "word": "search",
+    "type": "v, n",
+    "pronunciation": "/sɜːtʃ/",
+    "meaning": "tìm kiếm (v); sự tìm kiếm (n)",
+    "example": "Our team spent the morning searching the web for reliable open-source solutions.",
+    "synonyms": [
+      "look for",
+      "seek",
+      "investigation"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-011",
+    "word": "shut down",
+    "type": "v",
+    "pronunciation": "/ʃʌt daʊn/",
+    "meaning": "tắt máy, đóng cửa, ngừng hoạt động",
+    "example": "Remember to shut down your computer before leaving the office.",
+    "synonyms": [
+      "turn off",
+      "close",
+      "stop operating"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T06-012",
+    "word": "warning",
+    "type": "n",
+    "pronunciation": "/ˈwɔːnɪŋ/",
+    "meaning": "lời cảnh báo, sự báo trước",
+    "example": "The anti-virus software gave a warning about a suspicious email attachment.",
+    "synonyms": [
+      "caution",
+      "alert",
+      "admonition"
+    ],
+    "topicId": "T06",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-001",
+    "word": "affordable",
+    "type": "adj",
+    "pronunciation": "/əˈfɔːdəbl/",
+    "meaning": "giá cả phải chăng, có thể chi trả được",
+    "example": "The company is looking for an affordable office copying machine.",
+    "synonyms": [
+      "reasonably priced",
+      "cheap",
+      "inexpensive"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-002",
+    "word": "as needed",
+    "type": "adv",
+    "pronunciation": "/æz niːdɪd/",
+    "meaning": "khi cần thiết, lúc cần",
+    "example": "Office supplies are reordered as needed rather than on a fixed schedule.",
+    "synonyms": [
+      "whenever necessary",
+      "as required"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-003",
+    "word": "be in charge of",
+    "type": "v",
+    "pronunciation": "/biː ɪn tʃɑːdʒ ɒv/",
+    "meaning": "chịu trách nhiệm, phụ trách, quản lý",
+    "example": "Ms. Green will be in charge of maintaining the new office equipment.",
+    "synonyms": [
+      "be responsible for",
+      "manage",
+      "head"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-004",
+    "word": "capacity",
+    "type": "n",
+    "pronunciation": "/kəˈpæsəti/",
+    "meaning": "sức chứa, công suất, khả năng",
+    "example": "The paper shredder has a maximum capacity of twelve sheets per cycle.",
+    "synonyms": [
+      "volume",
+      "ability",
+      "maximum amount"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-005",
+    "word": "durable",
+    "type": "adj",
+    "pronunciation": "/ˈdjʊərəbl/",
+    "meaning": "bền bỉ, lâu bền",
+    "example": "We need to invest in durable office furniture that will last for years.",
+    "synonyms": [
+      "long-lasting",
+      "sturdy",
+      "resilient"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-006",
+    "word": "initiative",
+    "type": "n",
+    "pronunciation": "/ɪˈnɪʃətɪv/",
+    "meaning": "sáng kiến, sự chủ động",
+    "example": "Employees are encouraged to take the initiative to solve office workflow problems.",
+    "synonyms": [
+      "enterprise",
+      "lead",
+      "first step"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-007",
+    "word": "physically",
+    "type": "adv",
+    "pronunciation": "/ˈfɪzɪkli/",
+    "meaning": "về mặt thể chất, theo quy luật tự nhiên",
+    "example": "The heavy servers are physically located in the basement server room.",
+    "synonyms": [
+      "bodily",
+      "corporeally"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-008",
+    "word": "provider",
+    "type": "n",
+    "pronunciation": "/prəˈvaɪdə(r)/",
+    "meaning": "nhà cung cấp",
+    "example": "We are currently negotiating a better service contract with our internet provider.",
+    "synonyms": [
+      "supplier",
+      "caterer",
+      "vendor"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-009",
+    "word": "recur",
+    "type": "v",
+    "pronunciation": "/rɪˈkɜː(r)/",
+    "meaning": "lặp lại, tái diễn",
+    "example": "This software glitch tends to recur whenever we update the system.",
+    "synonyms": [
+      "repeat",
+      "happen again",
+      "reappear"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-010",
+    "word": "reduction",
+    "type": "n",
+    "pronunciation": "/rɪˈdʌkʃn/",
+    "meaning": "sự giảm bớt, sự sụt giảm",
+    "example": "The new energy-saving office technology led to a massive reduction in utility bills.",
+    "synonyms": [
+      "decrease",
+      "diminution",
+      "cutback"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-011",
+    "word": "stay on top of",
+    "type": "v",
+    "pronunciation": "/steɪ ɒn tɒp ɒv/",
+    "meaning": "nắm bắt tình hình, theo dõi sát sao",
+    "example": "Our office manager works hard to stay on top of the latest technology inventory.",
+    "synonyms": [
+      "keep informed about",
+      "control",
+      "stay updated on"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T07-012",
+    "word": "stock",
+    "type": "n, v",
+    "pronunciation": "/stɒk/",
+    "meaning": "kho lưu trữ, hàng trong kho (n); tích trữ, cung cấp hàng (v)",
+    "example": "We need to stock up on printer paper and ink cartridges before the busy season.",
+    "synonyms": [
+      "supply",
+      "inventory",
+      "store",
+      "hoard"
+    ],
+    "topicId": "T07",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-001",
+    "word": "appreciation",
+    "type": "n",
+    "pronunciation": "/əˌpriːʃiˈeɪʃn/",
+    "meaning": "sự đánh giá cao, sự biết ơn, sự hiểu thấu",
+    "example": "The manager expressed his appreciation for the team's hard work during the move.",
+    "synonyms": [
+      "recognition",
+      "gratitude",
+      "valuing"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-002",
+    "word": "be made of",
+    "type": "v",
+    "pronunciation": "/biː meɪd ɒv/",
+    "meaning": "được làm bằng, được cấu tạo từ",
+    "example": "This durable office desk is made of solid oak wood.",
+    "synonyms": [
+      "consist of",
+      "produced from"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-003",
+    "word": "bring in",
+    "type": "v",
+    "pronunciation": "/brɪŋ ɪn/",
+    "meaning": "mang vào, giới thiệu, tuyển dụng, thu hút",
+    "example": "The new office procedures are expected to bring in higher efficiency.",
+    "synonyms": [
+      "introduce",
+      "hire",
+      "recruit",
+      "attract"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-004",
+    "word": "casually",
+    "type": "adv",
+    "pronunciation": "/ˈkæʒuəli/",
+    "meaning": "tự nhiên, không trang trọng, tình cờ",
+    "example": "On Fridays, employees are allowed to dress casually.",
+    "synonyms": [
+      "informally",
+      "randomly",
+      "nonchalantly"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-005",
+    "word": "code",
+    "type": "n",
+    "pronunciation": "/kəʊd/",
+    "meaning": "mã, quy tắc, bộ luật",
+    "example": "All employees must follow the company's strict code of conduct.",
+    "synonyms": [
+      "rules",
+      "regulations",
+      "cipher"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-006",
+    "word": "expose",
+    "type": "v",
+    "pronunciation": "/ɪkˈspəʊz/",
+    "meaning": "phơi bày, lộ ra, tiếp xúc với",
+    "example": "Do not expose the confidential files to anyone outside the department.",
+    "synonyms": [
+      "reveal",
+      "make visible",
+      "uncover"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-007",
+    "word": "glimpse",
+    "type": "n, v",
+    "pronunciation": "/ɡlɪmps/",
+    "meaning": "cái nhìn thoáng qua (n); nhìn lướt qua (v)",
+    "example": "I caught a glimpse of the new office layout on the manager's desk.",
+    "synonyms": [
+      "brief view",
+      "quick look",
+      "peek"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-008",
+    "word": "out of",
+    "type": "prep",
+    "pronunciation": "/aʊt ɒv/",
+    "meaning": "hết, không còn, ra khỏi",
+    "example": "The copier is out of paper, so we need to open a new box.",
+    "synonyms": [
+      "depleted of",
+      "lacking",
+      "from the inside of"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-009",
+    "word": "outdated",
+    "type": "adj",
+    "pronunciation": "/ˌaʊtˈdeɪtɪd/",
+    "meaning": "lỗi thời, hết hạn",
+    "example": "These office filing procedures are outdated and need to be modernized.",
+    "synonyms": [
+      "obsolete",
+      "old-fashioned",
+      "out of date"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-010",
+    "word": "practice",
+    "type": "n, v",
+    "pronunciation": "/ˈpræktɪs/",
+    "meaning": "thói quen, lệ thường, sự thực hành (n); thực hành, luyện tập (v)",
+    "example": "It is a standard practice to back up all data before leaving at 5 PM.",
+    "synonyms": [
+      "custom",
+      "method",
+      "exercise",
+      "rehearse"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-011",
+    "word": "reinforce",
+    "type": "v",
+    "pronunciation": "/ˌriːɪnˈfɔːs/",
+    "meaning": "tăng cường, củng cố",
+    "example": "The workshop was designed to reinforce safe handling of office technology.",
+    "synonyms": [
+      "strengthen",
+      "support",
+      "boost"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T08-012",
+    "word": "verbally",
+    "type": "adv",
+    "pronunciation": "/ˈvɜːbəli/",
+    "meaning": "bằng lời nói, bằng truyền miệng",
+    "example": "The employee was warned verbally about arriving late before receiving a letter.",
+    "synonyms": [
+      "orally",
+      "by word of mouth"
+    ],
+    "topicId": "T08",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-001",
+    "word": "device",
+    "type": "n",
+    "pronunciation": "/dɪˈvaɪs/",
+    "meaning": "thiết bị, công cụ, máy móc",
+    "example": "This electronic device can scan documents and send them directly to your email.",
+    "synonyms": [
+      "gadget",
+      "apparatus",
+      "appliance",
+      "instrument"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-002",
+    "word": "facilitate",
+    "type": "v",
+    "pronunciation": "/fəˈsɪlɪteɪt/",
+    "meaning": "làm cho dễ dàng, tạo điều kiện thuận lợi",
+    "example": "The new communication network will facilitate team discussions across branches.",
+    "synonyms": [
+      "make easy",
+      "assist",
+      "expedite",
+      "help forward"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-003",
+    "word": "network",
+    "type": "n, v",
+    "pronunciation": "/ˈnetwɜːk/",
+    "meaning": "mạng lưới, hệ thống (n); kết nối, tạo mối quan hệ (v)",
+    "example": "Our office computer network needs an urgent security upgrade.",
+    "synonyms": [
+      "system",
+      "interconnection",
+      "web",
+      "connect"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-004",
+    "word": "popularity",
+    "type": "n",
+    "pronunciation": "/ˌpɒpjuˈlærəti/",
+    "meaning": "sự phổ biến, sự yêu mến của công chúng",
+    "example": "The popularity of wireless electronics has grown rapidly in recent years.",
+    "synonyms": [
+      "vogue",
+      "fame",
+      "general acceptance"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-005",
+    "word": "process",
+    "type": "v, n",
+    "pronunciation": "/ˈprəʊses/",
+    "meaning": "xử lý (v); quá trình, quy trình (n)",
+    "example": "The computer requires a powerful chip to process data quickly.",
+    "synonyms": [
+      "handle",
+      "deal with",
+      "procedure",
+      "operation"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-006",
+    "word": "replace",
+    "type": "v",
+    "pronunciation": "/rɪˈpleɪs/",
+    "meaning": "thay thế",
+    "example": "We need to replace the outdated servers with modern ones next month.",
+    "synonyms": [
+      "take the place of",
+      "substitute",
+      "exchange"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-007",
+    "word": "revolution",
+    "type": "n",
+    "pronunciation": "/ˌrevəˈluːʃn/",
+    "meaning": "cuộc cách mạng, sự xoay vòng",
+    "example": "The invention of microchips caused a revolution in electronics.",
+    "synonyms": [
+      "radical change",
+      "transformation",
+      "turnover"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-008",
+    "word": "sharp",
+    "type": "adj",
+    "pronunciation": "/ʃɑːp/",
+    "meaning": "sắc bén, rõ nét, thông minh, đột ngột",
+    "example": "There has been a sharp increase in the sales of portable tablets.",
+    "synonyms": [
+      "abrupt",
+      "acute",
+      "distinct",
+      "piercing"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-009",
+    "word": "skills",
+    "type": "n",
+    "pronunciation": "/skɪlz/",
+    "meaning": "kỹ năng, kỹ xảo",
+    "example": "The job requires strong technical skills in maintaining electronics.",
+    "synonyms": [
+      "abilities",
+      "expertise",
+      "talents"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-010",
+    "word": "software",
+    "type": "n",
+    "pronunciation": "/ˈsɒftweə(r)/",
+    "meaning": "phần mềm, chương trình máy tính",
+    "example": "The company developed custom software to track inventory data.",
+    "synonyms": [
+      "computer programs",
+      "applications"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-011",
+    "word": "store",
+    "type": "v, n",
+    "pronunciation": "/stɔː(r)/",
+    "meaning": "lưu trữ, tích trữ (v); cửa hàng, kho hàng (n)",
+    "example": "You can store thousands of large files on this external hard drive.",
+    "synonyms": [
+      "keep",
+      "save",
+      "preserve",
+      "shop"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T09-012",
+    "word": "technically",
+    "type": "adv",
+    "pronunciation": "/ˈteknɪkli/",
+    "meaning": "về mặt kỹ thuật, nói một cách nghiêm túc theo quy tắc",
+    "example": "Technically speaking, the device is compatible but lacks official support.",
+    "synonyms": [
+      "according to expert rules",
+      "scientifically"
+    ],
+    "topicId": "T09",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-001",
+    "word": "amenity",
+    "type": "n",
+    "pronunciation": "/əˈmiːnəti/",
+    "meaning": "tiện nghi, sự dễ chịu",
+    "example": "The modern office building offers amenities such as a gym and a cafeteria.",
+    "synonyms": [
+      "convenience",
+      "comfort",
+      "facility"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-002",
+    "word": "destroy",
+    "type": "v",
+    "pronunciation": "/dɪˈstrɔɪ/",
+    "meaning": "phá hủy, tiêu hủy",
+    "example": "The fire completely destroyed the old office records in the basement.",
+    "synonyms": [
+      "ruin",
+      "demolish",
+      "wipe out"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-003",
+    "word": "lease",
+    "type": "n, v",
+    "pronunciation": "/liːs/",
+    "meaning": "hợp đồng cho thuê (n); cho thuê, thuê (v)",
+    "example": "The company signed a five-year lease for the new headquarters building.",
+    "synonyms": [
+      "rent",
+      "charter",
+      "rental agreement"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-004",
+    "word": "liability",
+    "type": "n",
+    "pronunciation": "/ˌlaɪəˈbɪləti/",
+    "meaning": "trách nhiệm pháp lý, nghĩa vụ, khoản nợ",
+    "example": "The landlord has no liability for any damage to the tenant's personal electronics.",
+    "synonyms": [
+      "legal responsibility",
+      "obligation",
+      "debt"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-005",
+    "word": "occupant",
+    "type": "n",
+    "pronunciation": "/ˈɒkjʊpənt/",
+    "meaning": "người cư ngụ, người thuê nhà/văn phòng",
+    "example": "The previous occupants of the office left some furniture behind.",
+    "synonyms": [
+      "tenant",
+      "resident",
+      "inhabitant"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-006",
+    "word": "option",
+    "type": "n",
+    "pronunciation": "/ˈɒpʃn/",
+    "meaning": "sự lựa chọn, quyền lựa chọn",
+    "example": "We have the option to renew our office lease at the end of the year.",
+    "synonyms": [
+      "choice",
+      "alternative",
+      "preference"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-007",
+    "word": "periodic",
+    "type": "adj",
+    "pronunciation": "/ˌpɪəriˈɒdɪk/",
+    "meaning": "định kỳ, theo chu kỳ",
+    "example": "The building management conducts periodic safety inspections of all offices.",
+    "synonyms": [
+      "regular",
+      "recurrent",
+      "seasonal"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-008",
+    "word": "prior",
+    "type": "adj",
+    "pronunciation": "/ˈpraɪə(r)/",
+    "meaning": "trước, ưu tiên",
+    "example": "You must give thirty days' prior notice before moving out of the building.",
+    "synonyms": [
+      "earlier",
+      "previous",
+      "preceding"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-009",
+    "word": "scruple",
+    "type": "n, v",
+    "pronunciation": "/ˈskruːpl/",
+    "meaning": "sự đắn đo, sự do dự đạo đức (n); lưỡng lự (v)",
+    "example": "The unscrupulous landlord raised the rent without any prior notice.",
+    "synonyms": [
+      "hesitation",
+      "qualm",
+      "moral doubt"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-010",
+    "word": "subject to",
+    "type": "adj, v",
+    "pronunciation": "/səbˈdʒekt tuː/",
+    "meaning": "tùy thuộc vào, chịu sự chi phối của",
+    "example": "The construction plan of the office is subject to approval by the city council.",
+    "synonyms": [
+      "dependent on",
+      "conditional upon",
+      "exposed to"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-011",
+    "word": "suit",
+    "type": "v, n",
+    "pronunciation": "/suːt/",
+    "meaning": "thích hợp, phù hợp (v); bộ com-lê, vụ kiện (n)",
+    "example": "This open-plan workspace suits the needs of our creative marketing team.",
+    "synonyms": [
+      "fit",
+      "accommodate",
+      "be appropriate for"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T10-012",
+    "word": "tenant",
+    "type": "n",
+    "pronunciation": "/ˈtenənt/",
+    "meaning": "người thuê nhà, người thuê văn phòng",
+    "example": "The landlord reminded the tenants to keep the building lobby clean.",
+    "synonyms": [
+      "occupant",
+      "renter",
+      "lessee"
+    ],
+    "topicId": "T10",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-001",
+    "word": "benefit",
+    "type": "n, v",
+    "pronunciation": "/ˈbenɪfɪt/",
+    "meaning": "phúc lợi, lợi ích (n); giúp ích, có lợi cho (v)",
+    "example": "Our company offers a great compensation package with excellent health benefits.",
+    "synonyms": [
+      "advantage",
+      "perk",
+      "profit"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-002",
+    "word": "compensate",
+    "type": "v",
+    "pronunciation": "/ˈkɒmpenseɪt/",
+    "meaning": "đền bù, bồi thường, trả công",
+    "example": "The firm compensates its employees well for working overtime during busy seasons.",
+    "synonyms": [
+      "pay",
+      "reimburse",
+      "make up for"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-003",
+    "word": "delicate",
+    "type": "adj",
+    "pronunciation": "/ˈdelɪkət/",
+    "meaning": "tế nhị, nhạy cảm, tinh tế, mỏng manh",
+    "example": "Negotiating salaries and benefits can be a delicate process for fresh graduates.",
+    "synonyms": [
+      "sensitive",
+      "fragile",
+      "subtle"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-004",
+    "word": "eligible",
+    "type": "adj",
+    "pronunciation": "/ˈelɪdʒəbl/",
+    "meaning": "đủ tư cách, đủ điều kiện",
+    "example": "Employees become eligible for the retirement plan after one year of service.",
+    "synonyms": [
+      "qualified",
+      "entitled",
+      "suitable"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-005",
+    "word": "flexible",
+    "type": "adj",
+    "pronunciation": "/ˈfleksəbl/",
+    "meaning": "linh hoạt, dễ thích nghi",
+    "example": "We offer flexible benefits plans that can be tailored to individual needs.",
+    "synonyms": [
+      "adaptable",
+      "adjustable",
+      "pliant"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-006",
+    "word": "negotiate",
+    "type": "v",
+    "pronunciation": "/nɪˈɡəʊʃieɪt/",
+    "meaning": "đàm phán, thương lượng",
+    "example": "She managed to negotiate a higher starting salary and extra vacation days.",
+    "synonyms": [
+      "bargain",
+      "discuss terms",
+      "mediate"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-007",
+    "word": "raise",
+    "type": "n, v",
+    "pronunciation": "/reɪz/",
+    "meaning": "sự tăng lương (n); nâng lên, tăng lên (v)",
+    "example": "He received a significant raise following his excellent annual performance review.",
+    "synonyms": [
+      "increase",
+      "elevate",
+      "lift"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-008",
+    "word": "retire",
+    "type": "v",
+    "pronunciation": "/rɪˈtaɪə(r)/",
+    "meaning": "nghỉ hưu",
+    "example": "Our senior accountant plans to retire at the end of this financial year.",
+    "synonyms": [
+      "stop working",
+      "step down"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-009",
+    "word": "vested",
+    "type": "adj",
+    "pronunciation": "/ˈvestɪd/",
+    "meaning": "được bảo đảm, quyền được sở hữu cố định",
+    "example": "The employee's matching funds in the pension plan become fully vested after three years.",
+    "synonyms": [
+      "guaranteed",
+      "fixed",
+      "settled"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T11-010",
+    "word": "wage",
+    "type": "n",
+    "pronunciation": "/weɪdʒ/",
+    "meaning": "tiền công, tiền lương (thường trả theo giờ hoặc tuần)",
+    "example": "The government decided to increase the minimum hourly wage for workers.",
+    "synonyms": [
+      "salary",
+      "pay",
+      "earnings",
+      "remuneration"
+    ],
+    "topicId": "T11",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-001",
+    "word": "accomplishment",
+    "type": "n",
+    "pronunciation": "/əˈkʌmplɪʃmənt/",
+    "meaning": "thành tựu, thành tích, sự hoàn thành",
+    "example": "The recruitment team was impressed by the candidate's long list of accomplishments.",
+    "synonyms": [
+      "achievement",
+      "fulfillment",
+      "success"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-002",
+    "word": "bring together",
+    "type": "v",
+    "pronunciation": "/brɪŋ təˈɡeðə(r)/",
+    "meaning": "tập hợp, gom lại, kết hợp",
+    "example": "The career fair aims to bring together job seekers and top recruiters.",
+    "synonyms": [
+      "gather",
+      "collect",
+      "assemble",
+      "unite"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-003",
+    "word": "candidate",
+    "type": "n",
+    "pronunciation": "/ˈkændɪdət/",
+    "meaning": "ứng cử viên, người dự tuyển",
+    "example": "We are looking for a candidate who has strong communication skills.",
+    "synonyms": [
+      "applicant",
+      "job seeker",
+      "contender"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-004",
+    "word": "come up with",
+    "type": "v",
+    "pronunciation": "/kʌm ʌp wɪð/",
+    "meaning": "nghĩ ra, đưa ra (ý tưởng, kế hoạch)",
+    "example": "The HR department needs to come up with a new strategy to recruit developers.",
+    "synonyms": [
+      "produce",
+      "think of",
+      "invent",
+      "create"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-005",
+    "word": "commensurate",
+    "type": "adj",
+    "pronunciation": "/kəˈmenʃərət/",
+    "meaning": "xứng đáng, tương xứng với",
+    "example": "The starting salary will be commensurate with your experience and qualifications.",
+    "synonyms": [
+      "proportionate",
+      "equal",
+      "corresponding"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-006",
+    "word": "match",
+    "type": "n, v",
+    "pronunciation": "/mætʃ/",
+    "meaning": "sự phù hợp, đối thủ (n); làm cho phù hợp, hợp với (v)",
+    "example": "We try to match the right candidate with the right corporate culture.",
+    "synonyms": [
+      "fit",
+      "tally",
+      "equal",
+      "suit"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-007",
+    "word": "profile",
+    "type": "n, v",
+    "pronunciation": "/ˈprəʊfaɪl/",
+    "meaning": "hồ sơ, tiểu sử (n); mô tả sơ lược (v)",
+    "example": "The recruiter carefully reviewed the applicant's professional profile on LinkedIn.",
+    "synonyms": [
+      "biography",
+      "outline",
+      "sketch"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-008",
+    "word": "qualification",
+    "type": "n",
+    "pronunciation": "/ˌkwɒlɪfɪˈkeɪʃn/",
+    "meaning": "trình độ chuyên môn, bằng cấp, năng lực",
+    "example": "Does he have the necessary qualifications to manage the recruitment drive?",
+    "synonyms": [
+      "ability",
+      "credential",
+      "capability",
+      "fitness"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-009",
+    "word": "recruit",
+    "type": "v, n",
+    "pronunciation": "/rɪˈkruːt/",
+    "meaning": "tuyển dụng, chiêu mộ (v); lính mới, nhân viên mới (n)",
+    "example": "Our primary goal this quarter is to recruit top sales talents.",
+    "synonyms": [
+      "hire",
+      "employ",
+      "enlist",
+      "newcomer"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-010",
+    "word": "submit",
+    "type": "v",
+    "pronunciation": "/səbˈmɪt/",
+    "meaning": "nộp, trình, cam chịu",
+    "example": "Candidates are required to submit their resumes before the weekend.",
+    "synonyms": [
+      "hand in",
+      "present",
+      "tender",
+      "yield"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T12-011",
+    "word": "time-consuming",
+    "type": "adj",
+    "pronunciation": "/ˈtaɪm kənˈsjuːmɪŋ/",
+    "meaning": "tốn thời gian, mất nhiều thời gian",
+    "example": "Filtering through hundreds of digital resumes is a very time-consuming process.",
+    "synonyms": [
+      "slow",
+      "prolonged"
+    ],
+    "topicId": "T12",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-001",
+    "word": "ability",
+    "type": "n",
+    "pronunciation": "/əˈbɪləti/",
+    "meaning": "khả năng, năng lực",
+    "example": "The job interview is an opportunity to demonstrate your technical ability.",
+    "synonyms": [
+      "capability",
+      "capacity",
+      "skill",
+      "talent"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-002",
+    "word": "apply",
+    "type": "v",
+    "pronunciation": "/əˈplaɪ/",
+    "meaning": "nộp đơn ứng tuyển, áp dụng",
+    "example": "You can apply for the open position directly through our company website.",
+    "synonyms": [
+      "request",
+      "put in for",
+      "utilize",
+      "exert"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-003",
+    "word": "background",
+    "type": "n",
+    "pronunciation": "/ˈbækɡraʊnd/",
+    "meaning": "nền tảng, lai lịch, kinh nghiệm, bối cảnh",
+    "example": "The interviewer asked several questions about my educational background.",
+    "synonyms": [
+      "experience",
+      "credentials",
+      "history",
+      "setting"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-004",
+    "word": "cognitive",
+    "type": "adj",
+    "pronunciation": "/ˈkɒɡnətɪv/",
+    "meaning": "liên quan đến nhận thức, dựa trên hiểu biết",
+    "example": "Some modern enterprises use cognitive tests during the interviewing phase.",
+    "synonyms": [
+      "mental",
+      "intellectual",
+      "perceptual"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-005",
+    "word": "confidence",
+    "type": "n",
+    "pronunciation": "/ˈkɒnfɪdəns/",
+    "meaning": "sự tự tin, lòng tin tưởng, sự tin cậy",
+    "example": "Answering questions with clear confidence helps make a positive impression.",
+    "synonyms": [
+      "assurance",
+      "self-reliance",
+      "trust",
+      "belief"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-006",
+    "word": "constantly",
+    "type": "adv",
+    "pronunciation": "/ˈkɒnstəntli/",
+    "meaning": "liên tục, luôn luôn, không đổi",
+    "example": "In a competitive market, you must constantly look to upgrade your skills.",
+    "synonyms": [
+      "always",
+      "continually",
+      "perpetually"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-007",
+    "word": "expert",
+    "type": "n, adj",
+    "pronunciation": "/ˈekspɜːt/",
+    "meaning": "chuyên gia (n); chuyên thành thạo, lão luyện (adj)",
+    "example": "We brought in an IT expert to interview candidates for the engineer role.",
+    "synonyms": [
+      "specialist",
+      "authority",
+      "master",
+      "skilful"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-008",
+    "word": "follow up",
+    "type": "v, n",
+    "pronunciation": "/ˈfɒləʊ ʌp/",
+    "meaning": "theo sát, bước tiếp theo (v); sự theo dõi, tiếp nối (n)",
+    "example": "It is professional standard to follow up with a thank-you email after an interview.",
+    "synonyms": [
+      "pursue",
+      "check back",
+      "continuation"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-009",
+    "word": "hesitant",
+    "type": "adj",
+    "pronunciation": "/ˈhezɪtənt/",
+    "meaning": "do dự, ngập ngừng, lưỡng lự",
+    "example": "Do not appear hesitant when discussing your core technical accomplishments.",
+    "synonyms": [
+      "reluctant",
+      "undecided",
+      "wavering"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-010",
+    "word": "interview",
+    "type": "n, v",
+    "pronunciation": "/ˈɪntəvjuː/",
+    "meaning": "cuộc phỏng vấn (n); phỏng vấn (v)",
+    "example": "The manager wants to interview the final three applicants tomorrow morning.",
+    "synonyms": [
+      "meeting",
+      "interrogation",
+      "question"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-011",
+    "word": "present",
+    "type": "v, adj, n",
+    "pronunciation": "/prɪˈzent/",
+    "meaning": "trình bày, giới thiệu (v); có mặt, hiện tại (adj); món quà (n)",
+    "example": "You will be asked to present your portfolio during the second interview.",
+    "synonyms": [
+      "display",
+      "introduce",
+      "exhibit",
+      "current"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T13-012",
+    "word": "weakness",
+    "type": "n",
+    "pronunciation": "/ˈwiːknəs/",
+    "meaning": "điểm yếu, nhược điểm",
+    "example": "A common interview question asks you to discuss a professional weakness.",
+    "synonyms": [
+      "flaw",
+      "shortcoming",
+      "defect",
+      "frailty"
+    ],
+    "topicId": "T13",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-001",
+    "word": "conduct",
+    "type": "v, n",
+    "pronunciation": "/kənˈdʌkt/",
+    "meaning": "tiến hành, hướng dẫn (v); tư cách đạo đức, cách cư xử (n)",
+    "example": "The human resources department will conduct a training session for new hires on Friday.",
+    "synonyms": [
+      "carry out",
+      "guide",
+      "behavior",
+      "management"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-002",
+    "word": "generate",
+    "type": "v",
+    "pronunciation": "/ˈdʒenəreɪt/",
+    "meaning": "tạo ra, phát sinh",
+    "example": "The new training program is expected to generate a lot of interest among the staff.",
+    "synonyms": [
+      "produce",
+      "create",
+      "bring about"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-003",
+    "word": "hire",
+    "type": "v, n",
+    "pronunciation": "/ˈhaɪə(r)/",
+    "meaning": "thuê, tuyển dụng (v); nhân viên mới, sự thuê mướn (n)",
+    "example": "The company plans to hire five new software engineers next month.",
+    "synonyms": [
+      "employ",
+      "recruit",
+      "new employee"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-004",
+    "word": "keep track of",
+    "type": "v",
+    "pronunciation": "/kiːp træk ɒv/",
+    "meaning": "theo dõi, ghi nhớ, cập nhật tình hình",
+    "example": "The manager uses a spreadsheet to keep track of each employee's training progress.",
+    "synonyms": [
+      "monitor",
+      "record",
+      "follow"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-005",
+    "word": "look up to",
+    "type": "v",
+    "pronunciation": "/lʊk ʌp tuː/",
+    "meaning": "ngưỡng mộ, kính trọng",
+    "example": "Many new hires look up to the senior manager as a professional mentor.",
+    "synonyms": [
+      "admire",
+      "respect"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-006",
+    "word": "mentor",
+    "type": "n, v",
+    "pronunciation": "/ˈmentɔː(r)/",
+    "meaning": "người cố vấn, người hướng dẫn (n); hướng dẫn, cố vấn (v)",
+    "example": "She volunteered to mentor the interns during their first month at the firm.",
+    "synonyms": [
+      "guide",
+      "advisor",
+      "coach",
+      "counsel"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-007",
+    "word": "on-track",
+    "type": "adj",
+    "pronunciation": "/ɒn træk/",
+    "meaning": "đi đúng hướng, đúng tiến độ",
+    "example": "Despite some early delays, the orientation schedule is now back on-track.",
+    "synonyms": [
+      "on schedule",
+      "proceeding well"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-008",
+    "word": "reject",
+    "type": "v, n",
+    "pronunciation": "/rɪˈdʒekt/",
+    "meaning": "từ chối, bác bỏ (v); vật bị loại, sản phẩm lỗi (n)",
+    "example": "The committee decided to reject the application because it lacked necessary details.",
+    "synonyms": [
+      "turn down",
+      "refuse",
+      "decline"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-009",
+    "word": "set up",
+    "type": "v",
+    "pronunciation": "/set ʌp/",
+    "meaning": "thiết lập, sắp xếp, chuẩn bị",
+    "example": "Please help me set up the projector and chairs in the training room.",
+    "synonyms": [
+      "arrange",
+      "establish",
+      "prepare"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-010",
+    "word": "success",
+    "type": "n",
+    "pronunciation": "/səkˈses/",
+    "meaning": "sự thành công",
+    "example": "The success of the onboarding process depends on the cooperation of all departments.",
+    "synonyms": [
+      "achievement",
+      "prosperity",
+      "victory"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-011",
+    "word": "training",
+    "type": "n",
+    "pronunciation": "/ˈtreɪnɪŋ/",
+    "meaning": "sự đào tạo, sự huấn luyện",
+    "example": "New employees must complete a two-week safety training course.",
+    "synonyms": [
+      "instruction",
+      "education",
+      "coaching"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T14-012",
+    "word": "update",
+    "type": "v, n",
+    "pronunciation": "/ˌʌpˈdeɪt/",
+    "meaning": "cập nhật (v); thông tin mới nhất, sự cập nhật (n)",
+    "example": "The HR director will update the training manual to include new digital tools.",
+    "synonyms": [
+      "modernize",
+      "bring up to date",
+      "latest information"
+    ],
+    "topicId": "T14",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-001",
+    "word": "basis",
+    "type": "n",
+    "pronunciation": "/ˈbeɪsɪs/",
+    "meaning": "nền tảng, cơ sở, căn cứ",
+    "example": "Employee promotions are decided on the basis of performance reviews.",
+    "synonyms": [
+      "foundation",
+      "groundwork",
+      "base"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-002",
+    "word": "compensate",
+    "type": "v",
+    "pronunciation": "/ˈkɒmpenseɪt/",
+    "meaning": "bồi thường, đền bù, trả công",
+    "example": "The firm will compensate workers for any business travel expenses incurred.",
+    "synonyms": [
+      "pay",
+      "reimburse",
+      "remunerate"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-003",
+    "word": "delicate",
+    "type": "adj",
+    "pronunciation": "/ˈdelɪkət/",
+    "meaning": "tế nhị, nhạy cảm, tinh xảo",
+    "example": "Discussing a salary increase with your direct supervisor can be a delicate matter.",
+    "synonyms": [
+      "sensitive",
+      "subtle",
+      "fragile"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-004",
+    "word": "eligible",
+    "type": "adj",
+    "pronunciation": "/ˈelɪdʒəbl/",
+    "meaning": "đủ tư cách, đủ điều kiện",
+    "example": "After six months of employment, you become eligible for a promotion.",
+    "synonyms": [
+      "qualified",
+      "entitled",
+      "suitable"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-005",
+    "word": "flexible",
+    "type": "adj",
+    "pronunciation": "/ˈfleksəbl/",
+    "meaning": "linh hoạt, dễ thích ứng",
+    "example": "Our company offers flexible working hours as part of its promotion benefits package.",
+    "synonyms": [
+      "adaptable",
+      "adjustable",
+      "yielding"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-006",
+    "word": "negotiate",
+    "type": "v",
+    "pronunciation": "/nɪˈɡəʊʃieɪt/",
+    "meaning": "thương lượng, đàm phán",
+    "example": "He tried to negotiate a higher salary before accepting the new job offer.",
+    "synonyms": [
+      "bargain",
+      "discuss terms",
+      "settle"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-007",
+    "word": "raise",
+    "type": "n, v",
+    "pronunciation": "/reɪz/",
+    "meaning": "sự tăng lương (n); nâng lên, tăng lên (v)",
+    "example": "She received a significant raise after being promoted to senior designer.",
+    "synonyms": [
+      "increase",
+      "elevation",
+      "boost"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-008",
+    "word": "retire",
+    "type": "v",
+    "pronunciation": "/rɪˈtaɪə(r)/",
+    "meaning": "nghỉ hưu",
+    "example": "He plans to retire next year after thirty years of loyal service to the company.",
+    "synonyms": [
+      "stop working",
+      "step down"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-009",
+    "word": "vested",
+    "type": "adj",
+    "pronunciation": "/ˈvestɪd/",
+    "meaning": "được bảo đảm, hoàn toàn thuộc về",
+    "example": "Employees have a vested interest in the long-term stock promotion options of the company.",
+    "synonyms": [
+      "guaranteed",
+      "fixed",
+      "absolute"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T15-010",
+    "word": "wage",
+    "type": "n",
+    "pronunciation": "/weɪdʒ/",
+    "meaning": "tiền công, tiền lương (thường trả theo giờ hoặc tuần)",
+    "example": "The minimum wage was increased to meet the rising cost of living.",
+    "synonyms": [
+      "salary",
+      "pay",
+      "earnings"
+    ],
+    "topicId": "T15",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-001",
+    "word": "bargain",
+    "type": "n, v",
+    "pronunciation": "/ˈbɑːɡən/",
+    "meaning": "món hời, sự mặc cả (n); mặc cả, thương lượng giá (v)",
+    "example": "She loves shopping at flea markets because she can always find a good bargain.",
+    "synonyms": [
+      "good buy",
+      "deal",
+      "negotiate",
+      "haggle"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-002",
+    "word": "bear",
+    "type": "v",
+    "pronunciation": "/beə(r)/",
+    "meaning": "chịu đựng, gánh vác (chi phí/trách nhiệm)",
+    "example": "The customer will have to bear the shipping cost if they return the item.",
+    "synonyms": [
+      "tolerate",
+      "endure",
+      "sustain",
+      "carry"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-003",
+    "word": "behavior",
+    "type": "n",
+    "pronunciation": "/bɪˈheɪvjə(r)/",
+    "meaning": "hành vi, cách ứng xử",
+    "example": "Marketing teams study consumer behavior to improve their shopping experiences.",
+    "synonyms": [
+      "conduct",
+      "manner",
+      "actions"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-004",
+    "word": "checkout",
+    "type": "n",
+    "pronunciation": "/ˈtʃekaʊt/",
+    "meaning": "quầy thanh toán, việc thanh toán",
+    "example": "The line at the grocery store checkout was extremely long this afternoon.",
+    "synonyms": [
+      "payment counter",
+      "cashier desk"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-005",
+    "word": "comfort",
+    "type": "v, n",
+    "pronunciation": "/ˈkʌmfət/",
+    "meaning": "an ủi, làm cho thoải mái (v); sự thoải mái, sự an nhàn (n)",
+    "example": "Online shopping offers the comfort of buying items right from your home.",
+    "synonyms": [
+      "ease",
+      "solace",
+      "consolation",
+      "soothe"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-006",
+    "word": "expand",
+    "type": "v",
+    "pronunciation": "/ɪkˈspænd/",
+    "meaning": "mở rộng, phát triển",
+    "example": "The retail chain plans to expand its business by opening five new stores.",
+    "synonyms": [
+      "grow",
+      "enlarge",
+      "extend",
+      "develop"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-007",
+    "word": "explore",
+    "type": "v",
+    "pronunciation": "/ɪkˈsplɔː(r)/",
+    "meaning": "khám phá, khảo sát, tìm hiểu",
+    "example": "Shoppers can explore a wide variety of local products at the new mall.",
+    "synonyms": [
+      "investigate",
+      "examine",
+      "scout",
+      "search into"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-008",
+    "word": "item",
+    "type": "n",
+    "pronunciation": "/ˈaɪtəm/",
+    "meaning": "món hàng, vật phẩm, điều khoản",
+    "example": "Please check each item carefully before placing it in your shopping cart.",
+    "synonyms": [
+      "article",
+      "object",
+      "thing",
+      "piece"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-009",
+    "word": "mandatory",
+    "type": "adj",
+    "pronunciation": "/ˈmændətəri/",
+    "meaning": "bắt buộc",
+    "example": "It is mandatory for customers to show their receipts at the exit gate.",
+    "synonyms": [
+      "compulsory",
+      "required",
+      "obligatory"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-010",
+    "word": "merchandise",
+    "type": "n, v",
+    "pronunciation": "/ˈmɜːtʃəndaɪz/",
+    "meaning": "hàng hóa (n); buôn bán, tiếp thị hàng hóa (v)",
+    "example": "The department store returned the damaged merchandise to the vendor.",
+    "synonyms": [
+      "goods",
+      "commodities",
+      "products",
+      "trade"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-011",
+    "word": "strictly",
+    "type": "adv",
+    "pronunciation": "/ˈstrɪktli/",
+    "meaning": "một cách nghiêm ngặt, hoàn toàn",
+    "example": "The store policy on returning used electronics is strictly enforced.",
+    "synonyms": [
+      "rigorously",
+      "precisely",
+      "absolutely"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T16-012",
+    "word": "trend",
+    "type": "n, v",
+    "pronunciation": "/trend/",
+    "meaning": "xu hướng, mốt (n); có xu hướng (v)",
+    "example": "There is a growing trend toward buying organic cosmetics online.",
+    "synonyms": [
+      "tendency",
+      "fad",
+      "fashion",
+      "drift"
+    ],
+    "topicId": "T16",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-001",
+    "word": "cancel",
+    "type": "v",
+    "pronunciation": "/ˈkænsl/",
+    "meaning": "hủy bỏ",
+    "example": "We had to cancel our supply order because the vendor increased the price.",
+    "synonyms": [
+      "call off",
+      "annul",
+      "revoke"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-002",
+    "word": "comply",
+    "type": "v",
+    "pronunciation": "/kəmˈplaɪ/",
+    "meaning": "tuân theo, đồng ý làm theo",
+    "example": "All stationery supply shipments must comply with office quality standards.",
+    "synonyms": [
+      "abide by",
+      "conform",
+      "adhere to",
+      "obey"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-003",
+    "word": "consume",
+    "type": "v",
+    "pronunciation": "/kənˈsjuːm/",
+    "meaning": "tiêu thụ, sử dụng hết",
+    "example": "Our billing department consumes a large amount of paper every month.",
+    "synonyms": [
+      "use up",
+      "expend",
+      "absorb"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-004",
+    "word": "count",
+    "type": "v, n",
+    "pronunciation": "/kaʊnt/",
+    "meaning": "đếm, tính toán (v); tổng số đếm, sự kiểm kê (n)",
+    "example": "Please count the incoming supply boxes to ensure no items are missing.",
+    "synonyms": [
+      "calculate",
+      "enumerate",
+      "tally"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-005",
+    "word": "demand",
+    "type": "v, n",
+    "pronunciation": "/dɪˈmɑːnd/",
+    "meaning": "yêu cầu, đòi hỏi (v); nhu cầu, sự đòi hỏi (n)",
+    "example": "The rapid demand for new office software forced us to place a larger order.",
+    "synonyms": [
+      "require",
+      "request",
+      "need",
+      "claim"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-006",
+    "word": "efficiently",
+    "type": "adv",
+    "pronunciation": "/ɪˈfɪʃntli/",
+    "meaning": "một cách hiệu quả, có năng suất",
+    "example": "The automated inventory system manages ordering office supplies efficiently.",
+    "synonyms": [
+      "productively",
+      "effectively"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-007",
+    "word": "estimate",
+    "type": "v, n",
+    "pronunciation": "/ˈestɪmeɪt/",
+    "meaning": "ước lượng, đánh giá (v); sự ước lượng, bản báo giá (n)",
+    "example": "We asked the supplier to provide an estimate for the cost of twenty laptops.",
+    "synonyms": [
+      "approximate",
+      "evaluate",
+      "approximation",
+      "quotation"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-008",
+    "word": "invoice",
+    "type": "n, v",
+    "pronunciation": "/ˈɪnvɔɪs/",
+    "meaning": "hóa đơn bán hàng, chứng từ (n); lập hóa đơn (v)",
+    "example": "The supplier sent an invoice tracking the cost of office furniture.",
+    "synonyms": [
+      "bill",
+      "itemized statement"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-009",
+    "word": "order",
+    "type": "v, n",
+    "pronunciation": "/ˈɔːdə(r)/",
+    "meaning": "đặt hàng, ra lệnh (v); đơn đặt hàng, thứ tự, lệnh (n)",
+    "example": "You can order office supplies online through the internal vendor portal.",
+    "synonyms": [
+      "purchase",
+      "request",
+      "command",
+      "sequence"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-010",
+    "word": "provide",
+    "type": "v",
+    "pronunciation": "/prəˈvaɪd/",
+    "meaning": "cung cấp",
+    "example": "The manager agreed to provide extra printer ink cartridges as requested.",
+    "synonyms": [
+      "supply",
+      "furnish",
+      "afford"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-011",
+    "word": "surcharge",
+    "type": "n, v",
+    "pronunciation": "/ˈsɜːtʃɑːdʒ/",
+    "meaning": "khoản phụ phí (n); đánh thêm phí (v)",
+    "example": "There is a small surcharge for ordering express office delivery.",
+    "synonyms": [
+      "additional charge",
+      "extra fee"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T17-012",
+    "word": "track",
+    "type": "v, n",
+    "pronunciation": "/træk/",
+    "meaning": "theo dõi, lần theo dấu vết (v); đường mòn, dấu vết (n)",
+    "example": "We use a digital barcode system to track office supply stock levels.",
+    "synonyms": [
+      "trace",
+      "monitor",
+      "follow",
+      "path"
+    ],
+    "topicId": "T17",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-001",
+    "word": "carrier",
+    "type": "n",
+    "pronunciation": "/ˈkæriə(r)/",
+    "meaning": "người vận chuyển, công ty vận tải, hãng tàu/hàng không",
+    "example": "We need to find a reliable carrier that offers express shipping for international orders.",
+    "synonyms": [
+      "shipper",
+      "transporter",
+      "conveyer",
+      "courier"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-002",
+    "word": "catalog",
+    "type": "n, v",
+    "pronunciation": "/ˈkætəlɒɡ/",
+    "meaning": "danh mục sản phẩm (n); ghi vào danh mục, phân loại (v)",
+    "example": "You can browse our shipping catalog to check the delivery rates for different regions.",
+    "synonyms": [
+      "directory",
+      "inventory",
+      "list",
+      "record"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-003",
+    "word": "fulfill",
+    "type": "v",
+    "pronunciation": "/fʊlˈfɪl/",
+    "meaning": "hoàn thành, đáp ứng, thực hiện (đơn hàng/yêu cầu)",
+    "example": "The logistics center works 24/7 to fulfill customer orders as quickly as possible.",
+    "synonyms": [
+      "complete",
+      "satisfy",
+      "accomplish",
+      "execute"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-004",
+    "word": "guideline",
+    "type": "n",
+    "pronunciation": "/ˈɡaɪdlaɪn/",
+    "meaning": "hướng dẫn, nguyên tắc chỉ đạo",
+    "example": "Please follow the company guidelines for packaging fragile items before shipping.",
+    "synonyms": [
+      "rule",
+      "policy",
+      "instruction",
+      "direction"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-005",
+    "word": "integral",
+    "type": "adj",
+    "pronunciation": "/ˈɪntɪɡrəl/",
+    "meaning": "không thể thiếu, thiết yếu, trọn vẹn",
+    "example": "An efficient shipping tracking network is an integral part of modern e-commerce.",
+    "synonyms": [
+      "essential",
+      "indispensable",
+      "necessary",
+      "fundamental"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-006",
+    "word": "inventory",
+    "type": "n, v",
+    "pronunciation": "/ˈɪnvəntri/",
+    "meaning": "hàng tồn kho, sự kiểm kê (n); kiểm kê hàng hóa (v)",
+    "example": "The store manager checks the inventory weekly to make sure popular items are in stock.",
+    "synonyms": [
+      "stock",
+      "supply",
+      "goods",
+      "catalog"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-007",
+    "word": "minimize",
+    "type": "v",
+    "pronunciation": "/ˈmɪnɪmaɪz/",
+    "meaning": "giảm thiểu, đánh giá thấp",
+    "example": "Proper packaging helps minimize the risk of damage during shipping.",
+    "synonyms": [
+      "reduce",
+      "decrease",
+      "diminish",
+      "lessen"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-008",
+    "word": "on hand",
+    "type": "adj, adv",
+    "pronunciation": "/ɒn hænd/",
+    "meaning": "có sẵn, có trong tay",
+    "example": "We always keep extra shipping boxes on hand for large corporate orders.",
+    "synonyms": [
+      "available",
+      "accessible",
+      "ready",
+      "at hand"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-009",
+    "word": "remember",
+    "type": "v",
+    "pronunciation": "/rɪˈmembə(r)/",
+    "meaning": "nhớ, ghi nhớ",
+    "example": "Remember to write the correct shipping address on the label.",
+    "synonyms": [
+      "recall",
+      "bear in mind",
+      "keep in mind"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-010",
+    "word": "ship",
+    "type": "v, n",
+    "pronunciation": "/ʃɪp/",
+    "meaning": "gửi hàng, vận chuyển (v); tàu thủy (n)",
+    "example": "The warehouse will ship your package within twenty-four hours of ordering.",
+    "synonyms": [
+      "send",
+      "transport",
+      "deliver",
+      "dispatch"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-011",
+    "word": "sufficiently",
+    "type": "adv",
+    "pronunciation": "/səˈfɪʃntli/",
+    "meaning": "đủ, một cách đầy đủ",
+    "example": "The items were sufficiently wrapped to survive a long shipping journey.",
+    "synonyms": [
+      "adequately",
+      "enough",
+      "amply"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T18-012",
+    "word": "supply",
+    "type": "n, v",
+    "pronunciation": "/səˈplaɪ/",
+    "meaning": "nguồn cung cấp, đồ dùng (n); cung cấp, tiếp tế (v)",
+    "example": "The office manager ordered a fresh supply of shipping envelopes.",
+    "synonyms": [
+      "provide",
+      "furnish",
+      "stock",
+      "provision"
+    ],
+    "topicId": "T18",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-001",
+    "word": "charge",
+    "type": "v, n",
+    "pronunciation": "/tʃɑːdʒ/",
+    "meaning": "tính phí, phạt (v); tiền phí, khoản phí, trách nhiệm (n)",
+    "example": "The company does not charge extra for generating a digital invoice.",
+    "synonyms": [
+      "bill",
+      "cost",
+      "fee",
+      "price"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-002",
+    "word": "compile",
+    "type": "v",
+    "pronunciation": "/kəmˈpaɪl/",
+    "meaning": "thu thập, biên soạn, tập hợp",
+    "example": "Our accounting team needs to compile all outstanding invoices by Friday afternoon.",
+    "synonyms": [
+      "gather",
+      "collect",
+      "assemble",
+      "accumulate"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-003",
+    "word": "customer",
+    "type": "n",
+    "pronunciation": "/ˈkʌstəmə(r)/",
+    "meaning": "khách hàng",
+    "example": "The customer requested a detailed invoice showing the broken-down costs.",
+    "synonyms": [
+      "client",
+      "buyer",
+      "patron",
+      "shopper"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-004",
+    "word": "discount",
+    "type": "n, v",
+    "pronunciation": "/ˈdɪskaʊnt/",
+    "meaning": "sự giảm giá, chiết khấu (n); giảm giá (v)",
+    "example": "The vendor offered a 5% discount if the invoice was paid within ten days.",
+    "synonyms": [
+      "reduction",
+      "deduction",
+      "rebate",
+      "cut price"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-005",
+    "word": "efficient",
+    "type": "adj",
+    "pronunciation": "/ɪˈfɪʃnt/",
+    "meaning": "hiệu quả, có năng suất, có năng lực",
+    "example": "An efficient invoicing system significantly speeds up corporate payments.",
+    "synonyms": [
+      "effective",
+      "productive",
+      "capable",
+      "competent"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-006",
+    "word": "estimate",
+    "type": "v, n",
+    "pronunciation": "/ˈestɪmeɪt/",
+    "meaning": "ước lượng, đánh giá (v); sự ước lượng, bản báo giá (n)",
+    "example": "The final invoice amount was quite close to the initial cost estimate.",
+    "synonyms": [
+      "approximate",
+      "evaluate",
+      "approximation",
+      "quotation"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-007",
+    "word": "impose",
+    "type": "v",
+    "pronunciation": "/ɪmˈpəʊz/",
+    "meaning": "áp đặt, đánh (thuế/phí), ép buộc",
+    "example": "The supplier decided to impose a late penalty fee on unpaid invoices.",
+    "synonyms": [
+      "levy",
+      "inflict",
+      "enforce",
+      "apply"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-008",
+    "word": "mistake",
+    "type": "n, v",
+    "pronunciation": "/mɪˈsteɪk/",
+    "meaning": "lỗi, sai lầm (n); nhầm lẫn (v)",
+    "example": "Please review the invoice details to make sure there is no billing mistake.",
+    "synonyms": [
+      "error",
+      "fault",
+      "blunder",
+      "misunderstanding"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-009",
+    "word": "order",
+    "type": "v, n",
+    "pronunciation": "/ˈɔːdə(r)/",
+    "meaning": "đặt hàng, ra lệnh (v); đơn đặt hàng, thứ tự, lệnh (n)",
+    "example": "The invoice matches the items listed in our initial purchase order.",
+    "synonyms": [
+      "purchase",
+      "request",
+      "command",
+      "sequence"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-010",
+    "word": "promptly",
+    "type": "adv",
+    "pronunciation": "/ˈprɒmptli/",
+    "meaning": "ngay lập tức, nhanh chóng, đúng giờ",
+    "example": "All customer accounts are expected to settle their invoices promptly.",
+    "synonyms": [
+      "immediately",
+      "quickly",
+      "swiftly",
+      "without delay"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-011",
+    "word": "rectify",
+    "type": "v",
+    "pronunciation": "/ˈrektɪfaɪ/",
+    "meaning": "sửa chữa, khắc phục, hiệu chỉnh (lỗi sai)",
+    "example": "The accounting manager promised to rectify the billing error on our next invoice.",
+    "synonyms": [
+      "correct",
+      "remedy",
+      "fix",
+      "amend"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T19-012",
+    "word": "terms",
+    "type": "n",
+    "pronunciation": "/tɜːmz/",
+    "meaning": "điều khoản, điều kiện, kỳ hạn",
+    "example": "Make sure you read and agree to the payment terms outlined at the bottom of the invoice.",
+    "synonyms": [
+      "conditions",
+      "provisions",
+      "stipulations"
+    ],
+    "topicId": "T19",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-001",
+    "word": "adjustment",
+    "type": "n",
+    "pronunciation": "/əˈdʒʌstmənt/",
+    "meaning": "sự điều chỉnh, sự sửa đổi",
+    "example": "We need to make an adjustment to the stock numbers after the physical inventory count.",
+    "synonyms": [
+      "modification",
+      "alteration",
+      "adaptation",
+      "tuning"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-002",
+    "word": "automatically",
+    "type": "adv",
+    "pronunciation": "/ˌɔːtəˈmætɪkli/",
+    "meaning": "một cách tự động",
+    "example": "The database automatically updates the inventory level whenever a sale is processed.",
+    "synonyms": [
+      "spontaneously",
+      "mechanically",
+      "involuntarily"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-003",
+    "word": "crucial",
+    "type": "adj",
+    "pronunciation": "/ˈkruːʃl/",
+    "meaning": "chủ cốt, quyết định, rất quan trọng",
+    "example": "Keeping accurate records is crucial for efficient inventory management.",
+    "synonyms": [
+      "critical",
+      "essential",
+      "vital",
+      "pivotal"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-004",
+    "word": "discrepancy",
+    "type": "n",
+    "pronunciation": "/dɪˈskrepənsi/",
+    "meaning": "sự khác biệt, sự không nhất quán, sự chênh lệch",
+    "example": "The accountant noticed a discrepancy between the physical stock and the system log.",
+    "synonyms": [
+      "inconsistency",
+      "difference",
+      "divergence",
+      "disparity"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-005",
+    "word": "disturb",
+    "type": "v",
+    "pronunciation": "/dɪˈstɜːb/",
+    "meaning": "làm xáo trộn, làm phiền, quấy rầy",
+    "example": "Please do not disturb the warehouse staff while they are performing the annual count.",
+    "synonyms": [
+      "interrupt",
+      "bother",
+      "disrupt",
+      "agitate"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-006",
+    "word": "liability",
+    "type": "n",
+    "pronunciation": "/ˌlaɪəˈbɪləti/",
+    "meaning": "trách nhiệm pháp lý, nghĩa vụ, khoản nợ gánh nặng",
+    "example": "Excess inventory can become a financial liability if the merchandise expires.",
+    "synonyms": [
+      "responsibility",
+      "obligation",
+      "debt",
+      "burden"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-007",
+    "word": "reflect",
+    "type": "v",
+    "pronunciation": "/rɪˈflekt/",
+    "meaning": "phản ánh, chiếu rọi, suy ngẫm",
+    "example": "The digital manifest should accurately reflect the actual goods stored in the facility.",
+    "synonyms": [
+      "mirror",
+      "show",
+      "demonstrate",
+      "ponder"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-008",
+    "word": "run out of",
+    "type": "v",
+    "pronunciation": "/rʌn aʊt ɒv/",
+    "meaning": "hết, cạn kiệt (cái gì đó)",
+    "example": "We are about to run out of raw materials if the supplier delays the delivery.",
+    "synonyms": [
+      "exhaust",
+      "use up",
+      "deplete"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-009",
+    "word": "scan",
+    "type": "v, n",
+    "pronunciation": "/skæn/",
+    "meaning": "quét mã, nhìn lướt qua (v); sự quét, bản quét (n)",
+    "example": "The workers scan the barcode on each box to update the stock status instantly.",
+    "synonyms": [
+      "examine quickly",
+      "skim",
+      "read digitally"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-010",
+    "word": "subtract",
+    "type": "v",
+    "pronunciation": "/səbˈtrækt/",
+    "meaning": "trừ đi, bớt đi",
+    "example": "When merchandise is labeled as damaged, you must subtract it from the total assets.",
+    "synonyms": [
+      "deduct",
+      "take away",
+      "remove"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-011",
+    "word": "supply",
+    "type": "n, v",
+    "pronunciation": "/səˈplaɪ/",
+    "meaning": "nguồn cung cấp, kho dự trữ (n); cung cấp, tiếp tế (v)",
+    "example": "The main goal of logistics is to maintain an uninterrupted supply of consumer products.",
+    "synonyms": [
+      "stock",
+      "inventory",
+      "provide",
+      "furnish"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T20-012",
+    "word": "verify",
+    "type": "v",
+    "pronunciation": "/ˈverɪfaɪ/",
+    "meaning": "xác minh, kiểm chứng",
+    "example": "The supervisor must verify the shipment records before signing the receipt.",
+    "synonyms": [
+      "confirm",
+      "prove",
+      "authenticate",
+      "check"
+    ],
+    "topicId": "T20",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-001",
+    "word": "accept",
+    "type": "v",
+    "pronunciation": "/əkˈsept/",
+    "meaning": "chấp nhận, thừa nhận",
+    "example": "Most local banking institutions accept online signatures for opening checking accounts.",
+    "synonyms": [
+      "take",
+      "approve",
+      "agree to",
+      "receive"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-002",
+    "word": "balance",
+    "type": "n, v",
+    "pronunciation": "/ˈbæləns/",
+    "meaning": "số dư tài khoản, sự cân bằng (n); làm cho cân bằng, quyết toán (v)",
+    "example": "You can check your current account balance using the digital banking mobile app.",
+    "synonyms": [
+      "remainder",
+      "equilibrium",
+      "settle",
+      "equalize"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-003",
+    "word": "borrow",
+    "type": "v",
+    "pronunciation": "/ˈbɒrəʊ/",
+    "meaning": "vay, mượn",
+    "example": "Small retail companies often need to borrow capital from banks to expand business.",
+    "synonyms": [
+      "take on loan",
+      "hire",
+      "adopt"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-004",
+    "word": "cautiously",
+    "type": "adv",
+    "pronunciation": "/ˈkɔːʃəsli/",
+    "meaning": "một cách cẩn trọng, dè dặt",
+    "example": "The credit committee cautiously reviews each mortgage application to prevent defaults.",
+    "synonyms": [
+      "carefully",
+      "warily",
+      "prudently"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-005",
+    "word": "deduct",
+    "type": "v",
+    "pronunciation": "/dɪˈdʌkt/",
+    "meaning": "khấu trừ, trừ đi",
+    "example": "The bank will deduct a monthly maintenance fee if your balance falls below the minimum requirement.",
+    "synonyms": [
+      "subtract",
+      "take away",
+      "withdraw"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-006",
+    "word": "deposit",
+    "type": "v, n",
+    "pronunciation": "/dɪˈpɒzɪt/",
+    "meaning": "gửi tiền vào tài khoản, đặt cọc (v); tiền gửi, tiền đặt cọc (n)",
+    "example": "He went to the branch office to deposit a large cash amount into his savings account.",
+    "synonyms": [
+      "put down",
+      "bank",
+      "down payment",
+      "fund"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-007",
+    "word": "dividend",
+    "type": "n",
+    "pronunciation": "/ˈdɪvɪdend/",
+    "meaning": "cổ tức, tiền lãi được chia",
+    "example": "The banking group announced a higher annual dividend payout for its shareholders.",
+    "synonyms": [
+      "share of profits",
+      "gain",
+      "premium"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-008",
+    "word": "mortgage",
+    "type": "n, v",
+    "pronunciation": "/ˈmɔːɡɪdʒ/",
+    "meaning": "khoản vay thế chấp bằng tài sản, văn tự thế chấp (n); thế chấp (v)",
+    "example": "They took out a thirty-year mortgage to finance the purchase of their commercial office.",
+    "synonyms": [
+      "home loan",
+      "property pledge",
+      "security deed"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-009",
+    "word": "restricted",
+    "type": "adj",
+    "pronunciation": "/rɪˈstrɪktɪd/",
+    "meaning": "bị hạn chế, bị giới hạn",
+    "example": "Access to corporate fund transactions is strictly restricted to authorized executives.",
+    "synonyms": [
+      "limited",
+      "bounded",
+      "confined",
+      "curbed"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-010",
+    "word": "signature",
+    "type": "n",
+    "pronunciation": "/ˈsɪɡnətʃə(r)/",
+    "meaning": "chữ ký",
+    "example": "Please provide your official signature at the bottom of the check request document.",
+    "synonyms": [
+      "autograph",
+      "endorsement",
+      "sign-off"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-011",
+    "word": "take out",
+    "type": "v",
+    "pronunciation": "/teɪk aʊt/",
+    "meaning": "rút (tiền), nhận (khoản vay), lấy ra",
+    "example": "She decided to take out a short-term bank loan to manage the sudden cash crunch.",
+    "synonyms": [
+      "withdraw",
+      "extract",
+      "obtain",
+      "remove"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T21-012",
+    "word": "transaction",
+    "type": "n",
+    "pronunciation": "/trænˈzækʃn/",
+    "meaning": "giao dịch",
+    "example": "Every banking transaction is recorded with a unique digital identifier for tracing.",
+    "synonyms": [
+      "deal",
+      "business operation",
+      "proceeding",
+      "exchange"
+    ],
+    "topicId": "T21",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-001",
+    "word": "aggressive",
+    "type": "adj",
+    "pronunciation": "/əˈɡresɪv/",
+    "meaning": "quyết đoán, hung hăng, tích cực, táo bạo (trong đầu tư)",
+    "example": "An aggressive investor prefers high-risk stocks that offer potential for rapid growth.",
+    "synonyms": [
+      "assertive",
+      "bold",
+      "combative",
+      "pushy"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-002",
+    "word": "attitude",
+    "type": "n",
+    "pronunciation": "/ˈætɪtjuːd/",
+    "meaning": "thái độ, quan điểm",
+    "example": "Her positive attitude toward market fluctuations helps her stay calm during downturns.",
+    "synonyms": [
+      "mindset",
+      "outlook",
+      "stance",
+      "position"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-003",
+    "word": "commit",
+    "type": "v",
+    "pronunciation": "/kəˈmɪt/",
+    "meaning": "cam kết, bỏ vốn, giao phó",
+    "example": "You should not commit all your financial savings to a single investment fund.",
+    "synonyms": [
+      "pledge",
+      "allocate",
+      "dedicate",
+      "devote"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-004",
+    "word": "conservative",
+    "type": "adj",
+    "pronunciation": "/kənˈsɜːvətɪv/",
+    "meaning": "thận trọng, bảo thủ",
+    "example": "He chose a conservative investing strategy focused on stable government bonds.",
+    "synonyms": [
+      "cautious",
+      "traditional",
+      "guarded",
+      "moderate"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-005",
+    "word": "fund",
+    "type": "n, v",
+    "pronunciation": "/fʌnd/",
+    "meaning": "quỹ, tiền quỹ (n); tài trợ, cấp vốn (v)",
+    "example": "The company established a mutual fund to help employees save for retirement.",
+    "synonyms": [
+      "capital",
+      "endowment",
+      "finance",
+      "sponsor"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-006",
+    "word": "long-term",
+    "type": "adj",
+    "pronunciation": "/ˌlɒŋ ˈtɜːm/",
+    "meaning": "dài hạn, lâu dài",
+    "example": "Real estate is generally considered a profitable long-term investment asset.",
+    "synonyms": [
+      "extended",
+      "enduring",
+      "long-lasting"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-007",
+    "word": "portfolio",
+    "type": "n",
+    "pronunciation": "/pɔːtˈfəʊliəʊ/",
+    "meaning": "danh mục đầu tư, hồ sơ năng lực",
+    "example": "A diverse investment portfolio should include stocks, bonds, and real estate.",
+    "synonyms": [
+      "investment list",
+      "profile",
+      "collection"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-008",
+    "word": "pull out",
+    "type": "v, n",
+    "pronunciation": "/pʊl aʊt/",
+    "meaning": "rút vốn, rút lui (v); sự rút lui (n)",
+    "example": "The global firm decided to pull out of the volatile market before losses grew.",
+    "synonyms": [
+      "withdraw",
+      "retreat",
+      "extract"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-009",
+    "word": "resource",
+    "type": "n",
+    "pronunciation": "/rɪˈsɔːs/",
+    "meaning": "tài nguyên, nguồn tài lực",
+    "example": "We must allocate our financial resources wisely to achieve optimal returns.",
+    "synonyms": [
+      "assets",
+      "funds",
+      "supplies",
+      "capital"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-010",
+    "word": "return",
+    "type": "n, v",
+    "pronunciation": "/rɪˈtɜːn/",
+    "meaning": "tiền lãi, lợi nhuận, sự trở về (n); trả lại, mang lại (v)",
+    "example": "High-risk stock operations often offer a much higher rate of return.",
+    "synonyms": [
+      "profit",
+      "yield",
+      "gain",
+      "repay"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-011",
+    "word": "wisely",
+    "type": "adv",
+    "pronunciation": "/ˈwaɪzli/",
+    "meaning": "một cách thông minh, khôn ngoan",
+    "example": "If you invest your profits wisely, you can secure financial freedom early.",
+    "synonyms": [
+      "prudently",
+      "sensibly",
+      "shrewdly"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T22-012",
+    "word": "yield",
+    "type": "v, n",
+    "pronunciation": "/jiːld/",
+    "meaning": "mang lại, sinh lợi (v); sản lượng, lợi nhuận hoa lợi (n)",
+    "example": "These corporate bonds yield an annual interest rate of approximately seven percent.",
+    "synonyms": [
+      "produce",
+      "generate",
+      "return",
+      "profit"
+    ],
+    "topicId": "T22",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-001",
+    "word": "calculation",
+    "type": "n",
+    "pronunciation": "/ˌkælkjuˈleɪʃn/",
+    "meaning": "sự tính toán",
+    "example": "The accountant made an error in the tax calculation for the corporate income.",
+    "synonyms": [
+      "computation",
+      "estimation",
+      "assessment"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-002",
+    "word": "deadline",
+    "type": "n",
+    "pronunciation": "/ˈdedlaɪn/",
+    "meaning": "hạn chót, thời hạn cuối cùng",
+    "example": "The deadline for filing your annual individual tax return is April fifteenth.",
+    "synonyms": [
+      "time limit",
+      "cutoff date"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-003",
+    "word": "file",
+    "type": "v, n",
+    "pronunciation": "/faɪl/",
+    "meaning": "nộp (đơn/tờ khai), sắp xếp tài liệu (v); hồ sơ, tệp tin (n)",
+    "example": "You can file your taxes online to receive your refund much more quickly.",
+    "synonyms": [
+      "submit",
+      "send in",
+      "folder",
+      "document"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-004",
+    "word": "fill out",
+    "type": "v",
+    "pronunciation": "/fɪl aʊt/",
+    "meaning": "điền vào, hoàn thành (biểu mẫu/đơn)",
+    "example": "Please fill out this official form accurately before submitting it to the tax office.",
+    "synonyms": [
+      "complete",
+      "fill in"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-005",
+    "word": "give up",
+    "type": "v",
+    "pronunciation": "/ɡɪv ʌp/",
+    "meaning": "từ bỏ, đầu hàng, nhượng bộ",
+    "example": "Don't give up trying to understand tax exemptions; it can save you a lot of money.",
+    "synonyms": [
+      "abandon",
+      "quit",
+      "surrender",
+      "relinquish"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-006",
+    "word": "joint",
+    "type": "adj, n",
+    "pronunciation": "/dʒɔɪnt/",
+    "meaning": "chung, cùng nhau (adj); khớp xương, mối nối (n)",
+    "example": "Married couples have the legal option to file a joint tax return.",
+    "synonyms": [
+      "combined",
+      "shared",
+      "shared collective"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-007",
+    "word": "owe",
+    "type": "v",
+    "pronunciation": "/əʊ/",
+    "meaning": "nợ, phải trả",
+    "example": "According to the final audit, our enterprise does not owe any additional back taxes.",
+    "synonyms": [
+      "be in debt",
+      "be obligated to pay"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-008",
+    "word": "penalty",
+    "type": "n",
+    "pronunciation": "/ˈpenəlti/",
+    "meaning": "hình phạt, tiền phạt",
+    "example": "There is a severe financial penalty for submitting your tax forms late.",
+    "synonyms": [
+      "fine",
+      "punishment",
+      "forfeiture"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-009",
+    "word": "preparation",
+    "type": "n",
+    "pronunciation": "/ˌprepəˈreɪʃn/",
+    "meaning": "sự chuẩn bị",
+    "example": "Tax preparation takes a lot of time and requires gathering all receipts.",
+    "synonyms": [
+      "arrangement",
+      "readiness",
+      "groundwork"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-010",
+    "word": "refund",
+    "type": "n, v",
+    "pronunciation": "/ˈriːfʌnd/",
+    "meaning": "khoản tiền hoàn lại (n); hoàn tiền (v)",
+    "example": "I am looking forward to receiving my digital tax refund next week.",
+    "synonyms": [
+      "reimbursement",
+      "repayment",
+      "pay back"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-011",
+    "word": "spouse",
+    "type": "n",
+    "pronunciation": "/spaʊs/",
+    "meaning": "vợ hoặc chồng",
+    "example": "You need to fill out your spouse's employment details on this section.",
+    "synonyms": [
+      "partner",
+      "husband",
+      "wife",
+      "companion"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T23-012",
+    "word": "withhold",
+    "type": "v",
+    "pronunciation": "/wɪðˈhəʊld/",
+    "meaning": "khấu trừ tại chỗ, giữ lại, từ chối cấp",
+    "example": "Employers are required by law to withhold taxes from employee paychecks.",
+    "synonyms": [
+      "deduct at source",
+      "keep back",
+      "retain",
+      "repress"
+    ],
+    "topicId": "T23",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-001",
+    "word": "desire",
+    "type": "v, n",
+    "pronunciation": "/dɪˈzaɪə(r)/",
+    "meaning": "khao khát, mong muốn (v); sự thèm muốn, lòng ao ước (n)",
+    "example": "The company's dynamic growth reflects the owners' strong desire to expand into new markets.",
+    "synonyms": [
+      "wish",
+      "want",
+      "long for",
+      "aspiration"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-002",
+    "word": "detail",
+    "type": "v, n",
+    "pronunciation": "/ˈdiːteɪl/",
+    "meaning": "chi tiết hóa, trình bày tỉ mỉ (v); chi tiết, thành phần (n)",
+    "example": "The final financial statement must detail all source transactions and expenses.",
+    "synonyms": [
+      "specify",
+      "itemize",
+      "particular",
+      "feature"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-003",
+    "word": "forecast",
+    "type": "v, n",
+    "pronunciation": "/ˈfɔːkɑːst/",
+    "meaning": "dự báo, đoán trước (v); sự dự báo, sự tiên đoán (n)",
+    "example": "Based on current sheets, analysts forecast a strong increase in profits next quarter.",
+    "synonyms": [
+      "predict",
+      "project",
+      "prediction",
+      "prognosis"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-004",
+    "word": "level",
+    "type": "n",
+    "pronunciation": "/ˈlevl/",
+    "meaning": "mức, cấp độ, vị trí, trình độ",
+    "example": "The accountant reported that the cash level has dropped below the threshold.",
+    "synonyms": [
+      "amount",
+      "degree",
+      "grade",
+      "stage"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-005",
+    "word": "overall",
+    "type": "adj, adv",
+    "pronunciation": "/ˌəʊvərˈɔːl/",
+    "meaning": "toàn bộ, toàn diện, nhìn chung",
+    "example": "The overall financial health of our enterprise remains strong despite high inflation.",
+    "synonyms": [
+      "general",
+      "comprehensive",
+      "total",
+      "in general"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-006",
+    "word": "perspective",
+    "type": "n",
+    "pronunciation": "/pəˈspektɪv/",
+    "meaning": "góc nhìn, viễn cảnh, quan điểm",
+    "example": "From an audit perspective, every single balance sheet entry needs verifying.",
+    "synonyms": [
+      "viewpoint",
+      "outlook",
+      "stance",
+      "angle"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-007",
+    "word": "project",
+    "type": "v, n",
+    "pronunciation": "/prəˈdʒekt/",
+    "meaning": "dự kiến, phóng chiếu (v); dự án, kế hoạch đề án (n)",
+    "example": "We project that revenue will grow by ten percent after adding the new lines.",
+    "synonyms": [
+      "estimate",
+      "forecast",
+      "plan",
+      "scheme"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-008",
+    "word": "realistic",
+    "type": "adj",
+    "pronunciation": "/ˌriːəˈlɪstɪk/",
+    "meaning": "thực tế, có tính khả thi",
+    "example": "The board requires a realistic budget statement before funding the project.",
+    "synonyms": [
+      "practical",
+      "feasible",
+      "down-to-earth",
+      "reasonable"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-009",
+    "word": "target",
+    "type": "v, n",
+    "pronunciation": "/ˈtɑːɡɪt/",
+    "meaning": "nhắm tới, hướng tới (v); mục tiêu, đích (n)",
+    "example": "The dynamic campaign targets investors who desire sustainable tech growth.",
+    "synonyms": [
+      "aim at",
+      "direct to",
+      "goal",
+      "objective"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-010",
+    "word": "translation",
+    "type": "n",
+    "pronunciation": "/trænsˈleɪʃn/",
+    "meaning": "sự chuyển đổi, sự dịch nghĩa, sự biến đổi",
+    "example": "Currency translation is crucial when consolidating global financial reports.",
+    "synonyms": [
+      "conversion",
+      "interpretation",
+      "rendering"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-011",
+    "word": "typically",
+    "type": "adv",
+    "pronunciation": "/ˈtɪpɪkli/",
+    "meaning": "thông thường, điển hình, đặc trưng",
+    "example": "Corporate income statements are typically generated at the end of each quarter.",
+    "synonyms": [
+      "normally",
+      "usually",
+      "commonly",
+      "characteristically"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T24-012",
+    "word": "yield",
+    "type": "v, n",
+    "pronunciation": "/jiːld/",
+    "meaning": "mang lại, sinh ra lợi nhuận (v); hoa lợi, hiệu suất, lợi nhuận (n)",
+    "example": "The dynamic stock investment yielded massive financial gains for the firm.",
+    "synonyms": [
+      "produce",
+      "provide",
+      "return",
+      "profit"
+    ],
+    "topicId": "T24",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-001",
+    "word": "adjacent",
+    "type": "adj",
+    "pronunciation": "/əˈdʒeɪsnt/",
+    "meaning": "kế cận, liền kề, bên cạnh",
+    "example": "The legal department is located adjacent to the executive boardroom.",
+    "synonyms": [
+      "neighboring",
+      "adjoining",
+      "next to",
+      "bordering"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-002",
+    "word": "collaboration",
+    "type": "n",
+    "pronunciation": "/kəˌlæbəˈreɪʃn/",
+    "meaning": "sự cộng tác, sự hợp tác",
+    "example": "Close collaboration between departments is key to smooth building operations.",
+    "synonyms": [
+      "cooperation",
+      "partnership",
+      "teamwork",
+      "alliance"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-003",
+    "word": "concentrate",
+    "type": "v",
+    "pronunciation": "/ˈkɒnsntreɪt/",
+    "meaning": "tập trung, tụ họp",
+    "example": "The firm decided to concentrate its data hardware in the central IT office.",
+    "synonyms": [
+      "focus",
+      "center",
+      "cluster",
+      "gather"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-004",
+    "word": "conducive",
+    "type": "adj",
+    "pronunciation": "/kənˈdjuːsɪv/",
+    "meaning": "có lợi, dẫn đến, đóng góp vào",
+    "example": "An open workspace design is highly conducive to team collaboration.",
+    "synonyms": [
+      "favorable",
+      "helpful",
+      "advantageous",
+      "beneficial"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-005",
+    "word": "disrupt",
+    "type": "v",
+    "pronunciation": "/dɪsˈrʌpt/",
+    "meaning": "làm gián đoạn, làm xáo trộn, đập gãy",
+    "example": "The building renovation will temporarily disrupt traffic in the main lobby.",
+    "synonyms": [
+      "disturb",
+      "interrupt",
+      "disorder",
+      "upset"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-006",
+    "word": "hamper",
+    "type": "v",
+    "pronunciation": "/ˈhæmpə(r)/",
+    "meaning": "cản trở, làm vướng bận, gây trở ngại",
+    "example": "The layout mistake will hamper the movement of files between buildings.",
+    "synonyms": [
+      "hinder",
+      "impede",
+      "obstruct",
+      "block"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-007",
+    "word": "inconsiderately",
+    "type": "adv",
+    "pronunciation": "/ˌɪnkənˈsɪdərətli/",
+    "meaning": "thiếu thận trọng, vô ý thức, không chu đáo",
+    "example": "Someone inconsiderately left trash in the shared facility conference hall.",
+    "synonyms": [
+      "thoughtlessly",
+      "rudely",
+      "carelessly"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-008",
+    "word": "lobby",
+    "type": "n, v",
+    "pronunciation": "/ˈlɒbi/",
+    "meaning": "sảnh chờ, hành lang (n); vận động hành lang, thuyết phục (v)",
+    "example": "Please wait for the client in the main lobby of the property.",
+    "synonyms": [
+      "foyer",
+      "reception area",
+      "hallway",
+      "influence"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-009",
+    "word": "move",
+    "type": "v, n",
+    "pronunciation": "/muːv/",
+    "meaning": "di chuyển, dời chỗ, cảm động (v); sự di chuyển, hành động (n)",
+    "example": "The marketing division will move to the adjacent floor next week.",
+    "synonyms": [
+      "relocate",
+      "shift",
+      "transfer",
+      "relocation"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-010",
+    "word": "open",
+    "type": "adj, v",
+    "pronunciation": "/ˈəʊpən/",
+    "meaning": "mở rộng, công khai (adj); mở, khai mạc (v)",
+    "example": "Our executive manager maintains an open door policy for all staff ideas.",
+    "synonyms": [
+      "unlocked",
+      "accessible",
+      "uncovered",
+      "unlock"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-011",
+    "word": "opt",
+    "type": "v",
+    "pronunciation": "/ɒpt/",
+    "meaning": "chọn lựa, quyết định chọn",
+    "example": "Many departments opt to use remote digital cloud tools instead of filing cabinets.",
+    "synonyms": [
+      "choose",
+      "select",
+      "decide on",
+      "pick"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T25-012",
+    "word": "scrutiny",
+    "type": "n",
+    "pronunciation": "/ˈskruːtəni/",
+    "meaning": "sự xem xét kỹ lưỡng, sự giám sát chặt chẽ",
+    "example": "All spatial changes on the property are subject to strict legal scrutiny.",
+    "synonyms": [
+      "inspection",
+      "examination",
+      "audit",
+      "analysis"
+    ],
+    "topicId": "T25",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-001",
+    "word": "adhere to",
+    "type": "v",
+    "pronunciation": "/ədˈhɪə tuː/",
+    "meaning": "tuân theo, tôn trọng, gắn bó với",
+    "example": "All committee members must strictly adhere to the meeting guidelines.",
+    "synonyms": [
+      "abide by",
+      "comply with",
+      "conform to",
+      "follow"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-002",
+    "word": "agenda",
+    "type": "n",
+    "pronunciation": "/əˈdʒendə/",
+    "meaning": "chương trình nghị sự, những việc phải làm",
+    "example": "The board secretary distributed the agenda two days before the conference.",
+    "synonyms": [
+      "schedule",
+      "program",
+      "timetable",
+      "plan"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-003",
+    "word": "bring up",
+    "type": "v",
+    "pronunciation": "/brɪŋ ʌp/",
+    "meaning": "đưa ra (một vấn đề), nuôi dưỡng",
+    "example": "The chairman plans to bring up the budget deficit during the afternoon session.",
+    "synonyms": [
+      "introduce",
+      "mention",
+      "raise",
+      "broach"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-004",
+    "word": "conclude",
+    "type": "v",
+    "pronunciation": "/kənˈkluːd/",
+    "meaning": "kết luận, chấm dứt, hoàn thành",
+    "example": "The executive committee meeting concluded with a vote on the new expansion plan.",
+    "synonyms": [
+      "finish",
+      "terminate",
+      "end",
+      "close"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-005",
+    "word": "go ahead",
+    "type": "v, n",
+    "pronunciation": "/ɡəʊ əˈhed/",
+    "meaning": "tiến hành, đi trước (v); sự cho phép tiến hành (n)",
+    "example": "The board gave the management the go ahead to build the adjacent property.",
+    "synonyms": [
+      "proceed",
+      "advance",
+      "continue",
+      "permission"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-006",
+    "word": "goal",
+    "type": "n",
+    "pronunciation": "/ɡəʊl/",
+    "meaning": "mục tiêu, mục đích, đích đến",
+    "example": "Our primary goal this quarter is to reduce operational errors by ten percent.",
+    "synonyms": [
+      "objective",
+      "target",
+      "aim",
+      "purpose"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-007",
+    "word": "lengthy",
+    "type": "adj",
+    "pronunciation": "/ˈleŋθi/",
+    "meaning": "dài dòng, tốn thời gian",
+    "example": "The discussion on corporate collaboration became a lengthy and tiring debate.",
+    "synonyms": [
+      "long",
+      "extended",
+      "prolonged",
+      "drawn-out"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-008",
+    "word": "matter",
+    "type": "n, v",
+    "pronunciation": "/ˈmætə(r)/",
+    "meaning": "vấn đề, việc (n); có ý nghĩa, quan trọng (v)",
+    "example": "The legal department handles all confidential matters related to the project.",
+    "synonyms": [
+      "issue",
+      "affair",
+      "subject",
+      "count"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-009",
+    "word": "periodically",
+    "type": "adv",
+    "pronunciation": "/ˌpɪəriˈɒdɪkli/",
+    "meaning": "một cách định kỳ, theo chu kỳ",
+    "example": "The board of directors meets periodically to evaluate financial forecasts.",
+    "synonyms": [
+      "regularly",
+      "repeatedly",
+      "at intervals"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-010",
+    "word": "priority",
+    "type": "n",
+    "pronunciation": "/praɪˈɒrəti/",
+    "meaning": "sự ưu tiên, quyền ưu tiên",
+    "example": "Improving communication among segments is a top priority for the committee.",
+    "synonyms": [
+      "precedence",
+      "preference",
+      "prime concern"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-011",
+    "word": "progress",
+    "type": "n, v",
+    "pronunciation": "/ˈprəʊɡres/",
+    "meaning": "sự tiến bộ, sự tiến triển (n); tiến bộ, phát triển (v)",
+    "example": "The managers update the board on the project's progress every month.",
+    "synonyms": [
+      "advancement",
+      "improvement",
+      "growth",
+      "advance"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T26-012",
+    "word": "waste",
+    "type": "v, n, adj",
+    "pronunciation": "/weɪst/",
+    "meaning": "lãng phí, bỏ phí (v); sự lãng phí, rác thải (n); bỏ hoang (adj)",
+    "example": "We should not waste meeting time discussing realistic but unimportant details.",
+    "synonyms": [
+      "squander",
+      "misuse",
+      "extravagance",
+      "trash"
+    ],
+    "topicId": "T26",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-001",
+    "word": "brand",
+    "type": "n, v",
+    "pronunciation": "/brænd/",
+    "meaning": "nhãn hiệu, thương hiệu (n); khắc dấu, đóng mác thương hiệu (v)",
+    "example": "Our electronics brand is highly recognized for its strict quality control standards.",
+    "synonyms": [
+      "trademark",
+      "label",
+      "make",
+      "logo"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-002",
+    "word": "conform",
+    "type": "v",
+    "pronunciation": "/kənˈfɔːm/",
+    "meaning": "tuân thủ, thích hợp với, làm cho phù hợp",
+    "example": "All manufactured products must conform to global safety criteria.",
+    "synonyms": [
+      "comply",
+      "adhere",
+      "adapt",
+      "obey"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-003",
+    "word": "defect",
+    "type": "n, v",
+    "pronunciation": "/ˈdiːfekt/",
+    "meaning": "khuyết tật, nhược điểm, lỗi hỏng (n); bỏ đi, đào ngũ (v)",
+    "example": "The quality supervisor found a minor software defect in the sample device.",
+    "synonyms": [
+      "flaw",
+      "fault",
+      "imperfection",
+      "blemish"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-004",
+    "word": "enhance",
+    "type": "v",
+    "pronunciation": "/ɪnˈhɑːns/",
+    "meaning": "nâng cao, gia tăng, làm nổi bật",
+    "example": "The new testing procedures are designed to enhance customer satisfaction.",
+    "synonyms": [
+      "improve",
+      "boost",
+      "augment",
+      "elevate"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-005",
+    "word": "garment",
+    "type": "n",
+    "pronunciation": "/ˈɡɑːmənt/",
+    "meaning": "quần áo, hàng may mặc",
+    "example": "Every garment goes through strict scrutiny before being shipped to the store.",
+    "synonyms": [
+      "clothing",
+      "apparel",
+      "attire",
+      "dress"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-006",
+    "word": "inspect",
+    "type": "v",
+    "pronunciation": "/ɪnˈspekt/",
+    "meaning": "kiểm tra, thanh tra, giám sát",
+    "example": "Engineers inspect the assembly line periodically to prevent manufacturing flaws.",
+    "synonyms": [
+      "examine",
+      "scrutinize",
+      "check",
+      "investigate"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-007",
+    "word": "perceptive",
+    "type": "adj",
+    "pronunciation": "/pəˈseptɪv/",
+    "meaning": "mẫn cảm, sâu sắc, có khả năng nhận thức nhanh",
+    "example": "A perceptive inspector can quickly notice tiny scratches on the items.",
+    "synonyms": [
+      "observant",
+      "insightful",
+      "discerning",
+      "sharp"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-008",
+    "word": "repel",
+    "type": "v",
+    "pronunciation": "/rɪˈpel/",
+    "meaning": "đẩy lùi, khước từ, chống lại (không cho thấm qua)",
+    "example": "The jackets are treated with a special solution to repel moisture and rain.",
+    "synonyms": [
+      "resist",
+      "ward off",
+      "drive back",
+      "reject"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-009",
+    "word": "take back",
+    "type": "v",
+    "pronunciation": "/teɪk bæk/",
+    "meaning": "nhận lại, rút lại (lời nói), trả lại cửa hàng",
+    "example": "The store agreed to take back the defective dynamic hardware device.",
+    "synonyms": [
+      "return",
+      "retract",
+      "withdraw"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-010",
+    "word": "throw out",
+    "type": "v",
+    "pronunciation": "/θrəʊ aʊt/",
+    "meaning": "vứt bỏ, bác bỏ, đuổi ra",
+    "example": "We must throw out any components that do not adhere to company criteria.",
+    "synonyms": [
+      "discard",
+      "reject",
+      "dismiss",
+      "get rid of"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-011",
+    "word": "uniform",
+    "type": "adj, n",
+    "pronunciation": "/ˈjuːnɪfɔːm/",
+    "meaning": "đồng đều, giống nhau (adj); đồng phục (n)",
+    "example": "Quality control ensures that the size of all items is completely uniform.",
+    "synonyms": [
+      "consistent",
+      "identical",
+      "homogeneous",
+      "outfit"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T27-012",
+    "word": "wrinkle",
+    "type": "n, v",
+    "pronunciation": "/ˈrɪŋkl/",
+    "meaning": "nếp nhăn, nếp gấp (n); làm nhăn, hằn nếp (v)",
+    "example": "This fabric is highly preferred because it does not wrinkle easily after washing.",
+    "synonyms": [
+      "crease",
+      "fold",
+      "line",
+      "rumple"
+    ],
+    "topicId": "T27",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-001",
+    "word": "accommodate",
+    "type": "v",
+    "pronunciation": "/əˈkɒmədeɪt/",
+    "meaning": "đáp ứng, điều tiết, cung cấp tiện nghi",
+    "example": "Management tried to accommodate the staff's request for flexible working hours.",
+    "synonyms": [
+      "adjust to",
+      "fit",
+      "suit",
+      "provide for"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-002",
+    "word": "arrangement",
+    "type": "n",
+    "pronunciation": "/əˈreɪndʒmənt/",
+    "meaning": "sự sắp xếp, sự thu xếp",
+    "example": "The managers made an arrangement to handle the staff shortage during the peak season.",
+    "synonyms": [
+      "preparation",
+      "plan",
+      "system",
+      "setup"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-003",
+    "word": "association",
+    "type": "n",
+    "pronunciation": "/əˌsəʊʃiˈeɪʃn/",
+    "meaning": "hiệp hội, sự liên kết",
+    "example": "The local business association provides management training for small enterprise owners.",
+    "synonyms": [
+      "organization",
+      "alliance",
+      "union",
+      "society"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-004",
+    "word": "attend",
+    "type": "v",
+    "pronunciation": "/əˈtend/",
+    "meaning": "tham dự, có mặt",
+    "example": "It is important that all department heads attend the monthly management meeting.",
+    "synonyms": [
+      "be present at",
+      "go to",
+      "participate in"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-005",
+    "word": "get in touch",
+    "type": "v",
+    "pronunciation": "/ɡet ɪn tʌtʃ/",
+    "meaning": "liên lạc, giữ liên lạc",
+    "example": "The director prefers to get in touch with department leads by phone directly.",
+    "synonyms": [
+      "contact",
+      "communicate with",
+      "keep in contact"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-006",
+    "word": "hold",
+    "type": "v",
+    "pronunciation": "/həʊld/",
+    "meaning": "tổ chức, tiến hành, giữ",
+    "example": "The company will hold a seminar on effective conflict resolution management.",
+    "synonyms": [
+      "conduct",
+      "organize",
+      "host",
+      "contain"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-007",
+    "word": "location",
+    "type": "n",
+    "pronunciation": "/ləʊˈkeɪʃn/",
+    "meaning": "vị trí, địa điểm",
+    "example": "The new satellite office is in a convenient location near the airport.",
+    "synonyms": [
+      "place",
+      "site",
+      "venue",
+      "position"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-008",
+    "word": "overcrowded",
+    "type": "adj",
+    "pronunciation": "/ˌəʊvəˈkraʊdɪd/",
+    "meaning": "quá đông nghịt, quá tải",
+    "example": "The meeting room was overcrowded, making it difficult to maintain management focus.",
+    "synonyms": [
+      "jammed",
+      "packed",
+      "congested",
+      "full"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-009",
+    "word": "register",
+    "type": "v, n",
+    "pronunciation": "/ˈredʒɪstə(r)/",
+    "meaning": "đăng ký (v); danh sách đăng ký (n)",
+    "example": "Please register your attendance at the management training desk upon arrival.",
+    "synonyms": [
+      "sign up",
+      "enroll",
+      "record",
+      "list"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-010",
+    "word": "select",
+    "type": "v, adj",
+    "pronunciation": "/sɪˈlekt/",
+    "meaning": "lựa chọn (v); tuyển chọn kỹ lưỡng (adj)",
+    "example": "Management will select a new supervisor based on leadership potential.",
+    "synonyms": [
+      "choose",
+      "pick out",
+      "prefer",
+      "choice"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-011",
+    "word": "session",
+    "type": "n",
+    "pronunciation": "/ˈseʃn/",
+    "meaning": "phiên họp, buổi họp",
+    "example": "The morning session focuses on improving inter-departmental cooperation.",
+    "synonyms": [
+      "meeting",
+      "assembly",
+      "period",
+      "sitting"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T28-012",
+    "word": "take part in",
+    "type": "v",
+    "pronunciation": "/teɪk pɑːt ɪn/",
+    "meaning": "tham dự, tham gia vào",
+    "example": "Staff are encouraged to take part in the management feedback survey.",
+    "synonyms": [
+      "participate in",
+      "join",
+      "engage in"
+    ],
+    "topicId": "T28",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-001",
+    "word": "attend",
+    "type": "v",
+    "pronunciation": "/əˈtend/",
+    "meaning": "tham dự, có mặt",
+    "example": "All managers are expected to attend the personnel orientation workshop.",
+    "synonyms": [
+      "be present at",
+      "participate in",
+      "go to"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-002",
+    "word": "be in charge of",
+    "type": "v",
+    "pronunciation": "/biː ɪn tʃɑːdʒ ɒv/",
+    "meaning": "chịu trách nhiệm, quản lý",
+    "example": "She will be in charge of the personnel department starting next quarter.",
+    "synonyms": [
+      "manage",
+      "head",
+      "be responsible for"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-003",
+    "word": "capacity",
+    "type": "n",
+    "pronunciation": "/kəˈpæsəti/",
+    "meaning": "sức chứa, năng suất, năng lực",
+    "example": "The personnel director has the capacity to resolve conflicts effectively.",
+    "synonyms": [
+      "ability",
+      "volume",
+      "potential",
+      "power"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-004",
+    "word": "durable",
+    "type": "adj",
+    "pronunciation": "/ˈdjʊərəbl/",
+    "meaning": "bền bỉ, lâu bền",
+    "example": "We seek personnel with durable commitment to our company’s long-term goals.",
+    "synonyms": [
+      "long-lasting",
+      "sturdy",
+      "resilient",
+      "tough"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-005",
+    "word": "initiative",
+    "type": "n",
+    "pronunciation": "/ɪˈnɪʃətɪv/",
+    "meaning": "sáng kiến, sự chủ động",
+    "example": "Employees showing initiative often get promoted to personnel management roles.",
+    "synonyms": [
+      "enterprise",
+      "lead",
+      "first step",
+      "drive"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-006",
+    "word": "physically",
+    "type": "adv",
+    "pronunciation": "/ˈfɪzɪkli/",
+    "meaning": "về mặt thể chất",
+    "example": "The personnel office is physically located on the third floor of the building.",
+    "synonyms": [
+      "bodily",
+      "corporeally"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-007",
+    "word": "provider",
+    "type": "n",
+    "pronunciation": "/prəˈvaɪdə(r)/",
+    "meaning": "nhà cung cấp",
+    "example": "Our personnel department acts as a service provider for internal employee needs.",
+    "synonyms": [
+      "supplier",
+      "caterer",
+      "vendor"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-008",
+    "word": "recur",
+    "type": "v",
+    "pronunciation": "/rɪˈkɜː(r)/",
+    "meaning": "tái diễn, lặp lại",
+    "example": "Management strives to resolve personnel issues before they recur.",
+    "synonyms": [
+      "repeat",
+      "happen again",
+      "reappear"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-009",
+    "word": "reduction",
+    "type": "n",
+    "pronunciation": "/rɪˈdʌkʃn/",
+    "meaning": "sự giảm bớt",
+    "example": "The personnel department oversaw a planned reduction in staff size.",
+    "synonyms": [
+      "decrease",
+      "cutback",
+      "diminution"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-010",
+    "word": "stay on top of",
+    "type": "v",
+    "pronunciation": "/steɪ ɒn tɒp ɒv/",
+    "meaning": "nắm bắt tình hình, kiểm soát tốt",
+    "example": "To be effective, personnel directors must stay on top of labor law changes.",
+    "synonyms": [
+      "keep informed",
+      "control",
+      "be updated on"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-011",
+    "word": "stock",
+    "type": "n, v",
+    "pronunciation": "/stɒk/",
+    "meaning": "kho hàng (n); tích trữ (v)",
+    "example": "The personnel team keeps a stock of training manuals ready for new hires.",
+    "synonyms": [
+      "inventory",
+      "supply",
+      "hoard",
+      "store"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T29-012",
+    "word": "theft",
+    "type": "n",
+    "pronunciation": "/θeft/",
+    "meaning": "sự trộm cắp",
+    "example": "Personnel management must investigate any allegations of company property theft.",
+    "synonyms": [
+      "robbery",
+      "stealing",
+      "burglary"
+    ],
+    "topicId": "T29",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-001",
+    "word": "allocate",
+    "type": "v",
+    "pronunciation": "/ˈæləkeɪt/",
+    "meaning": "phân bổ, cấp cho",
+    "example": "The planning committee will allocate more funds for the new marketing campaign.",
+    "synonyms": [
+      "assign",
+      "allot",
+      "distribute",
+      "earmark"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-002",
+    "word": "anticipate",
+    "type": "v",
+    "pronunciation": "/ænˈtɪsɪpeɪt/",
+    "meaning": "dự đoán, lường trước",
+    "example": "We anticipate a significant increase in operational costs for the next fiscal year.",
+    "synonyms": [
+      "foresee",
+      "expect",
+      "predict",
+      "envision"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-003",
+    "word": "budget",
+    "type": "n, v",
+    "pronunciation": "/ˈbʌdʒɪt/",
+    "meaning": "ngân sách (n); lập ngân sách (v)",
+    "example": "The department must adhere to the annual budget approved by the board.",
+    "synonyms": [
+      "financial plan",
+      "allowance",
+      "allocate"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-004",
+    "word": "calculate",
+    "type": "v",
+    "pronunciation": "/ˈkælkjuleɪt/",
+    "meaning": "tính toán",
+    "example": "Use this software to calculate the total projected expenses for the project.",
+    "synonyms": [
+      "compute",
+      "figure out",
+      "estimate",
+      "reckon"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-005",
+    "word": "compulsory",
+    "type": "adj",
+    "pronunciation": "/kəmˈpʌlsəri/",
+    "meaning": "bắt buộc",
+    "example": "Attendance at the budget planning meeting is compulsory for all managers.",
+    "synonyms": [
+      "mandatory",
+      "required",
+      "obligatory"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-006",
+    "word": "cutback",
+    "type": "n",
+    "pronunciation": "/ˈkʌtbæk/",
+    "meaning": "sự cắt giảm",
+    "example": "Due to lower revenue, we are forced to implement severe cutbacks in office spending.",
+    "synonyms": [
+      "reduction",
+      "decrease",
+      "curtailment"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-007",
+    "word": "expenditure",
+    "type": "n",
+    "pronunciation": "/ɪkˈspendɪtʃə(r)/",
+    "meaning": "sự chi tiêu, khoản chi",
+    "example": "The planning committee monitors every expenditure to ensure budget compliance.",
+    "synonyms": [
+      "spending",
+      "outlay",
+      "payment",
+      "expense"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-008",
+    "word": "fiscal",
+    "type": "adj",
+    "pronunciation": "/ˈfɪskl/",
+    "meaning": "(thuộc) tài chính, năm tài chính",
+    "example": "The new budget will take effect at the start of the fiscal year.",
+    "synonyms": [
+      "financial",
+      "monetary",
+      "budgetary"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-009",
+    "word": "margin",
+    "type": "n",
+    "pronunciation": "/ˈmɑːdʒɪn/",
+    "meaning": "biên lợi nhuận, lề",
+    "example": "Our profit margin has decreased slightly due to rising material costs.",
+    "synonyms": [
+      "profitability",
+      "edge",
+      "difference"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-010",
+    "word": "project",
+    "type": "v, n",
+    "pronunciation": "/prəˈdʒekt/",
+    "meaning": "dự kiến (v); dự án (n)",
+    "example": "We project that budget requirements will remain stable throughout the year.",
+    "synonyms": [
+      "estimate",
+      "forecast",
+      "plan"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-011",
+    "word": "revenue",
+    "type": "n",
+    "pronunciation": "/ˈrevənjuː/",
+    "meaning": "doanh thu, lợi tức",
+    "example": "The company relies on diverse revenue streams to maintain financial stability.",
+    "synonyms": [
+      "income",
+      "earnings",
+      "proceeds",
+      "turnover"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T30-012",
+    "word": "verify",
+    "type": "v",
+    "pronunciation": "/ˈverɪfaɪ/",
+    "meaning": "xác minh, kiểm chứng",
+    "example": "Please verify all receipt figures against the budget report.",
+    "synonyms": [
+      "confirm",
+      "check",
+      "authenticate",
+      "validate"
+    ],
+    "topicId": "T30",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-001",
+    "word": "accountant",
+    "type": "n",
+    "pronunciation": "/əˈkaʊntənt/",
+    "meaning": "kế toán viên",
+    "example": "Our firm's accountant reviewed all tax documents before the deadline.",
+    "synonyms": [
+      "bookkeeper",
+      "auditor",
+      "financial officer"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-002",
+    "word": "accumulated",
+    "type": "adj",
+    "pronunciation": "/əˈkjuːmjəleɪtɪd/",
+    "meaning": "được tích lũy, cộng dồn",
+    "example": "The accumulated taxes for the past three years are due by the end of the month.",
+    "synonyms": [
+      "collected",
+      "amassed",
+      "gathered",
+      "built up"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-003",
+    "word": "asset",
+    "type": "n",
+    "pronunciation": "/ˈæset/",
+    "meaning": "tài sản, của cải",
+    "example": "Liquid assets must be reported clearly in the annual tax filing.",
+    "synonyms": [
+      "property",
+      "capital",
+      "possession",
+      "resource"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-004",
+    "word": "audit",
+    "type": "n, v",
+    "pronunciation": "/ˈɔːdɪt/",
+    "meaning": "sự kiểm toán (n); kiểm toán (v)",
+    "example": "The government launched a tax audit of our financial records last week.",
+    "synonyms": [
+      "inspection",
+      "examination",
+      "review",
+      "check"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-005",
+    "word": "budget",
+    "type": "n, v",
+    "pronunciation": "/ˈbʌdʒɪt/",
+    "meaning": "ngân sách (n); lập ngân sách (v)",
+    "example": "The tax preparation budget must account for potential consultant fees.",
+    "synonyms": [
+      "financial plan",
+      "allowance"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-006",
+    "word": "build up",
+    "type": "v",
+    "pronunciation": "/bɪld ʌp/",
+    "meaning": "xây dựng, tích lũy",
+    "example": "We need to build up our cash reserves to handle upcoming tax payments.",
+    "synonyms": [
+      "accumulate",
+      "develop",
+      "increase"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-007",
+    "word": "client",
+    "type": "n",
+    "pronunciation": "/ˈklaɪənt/",
+    "meaning": "khách hàng",
+    "example": "The accounting firm specializes in advising small business clients on tax laws.",
+    "synonyms": [
+      "customer",
+      "patron",
+      "buyer"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-008",
+    "word": "debt",
+    "type": "n",
+    "pronunciation": "/det/",
+    "meaning": "khoản nợ",
+    "example": "Paying off high-interest debt is a priority before calculating final taxes.",
+    "synonyms": [
+      "liability",
+      "obligation",
+      "arrears"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-009",
+    "word": "outstanding",
+    "type": "adj",
+    "pronunciation": "/aʊtˈstændɪŋ/",
+    "meaning": "chưa thanh toán, còn tồn đọng, xuất sắc",
+    "example": "The company has several outstanding invoices that must be paid before year-end taxes.",
+    "synonyms": [
+      "unpaid",
+      "unresolved",
+      "due",
+      "pending"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-010",
+    "word": "profitable",
+    "type": "adj",
+    "pronunciation": "/ˈprɒfɪtəbl/",
+    "meaning": "có lãi, sinh lời",
+    "example": "Even highly profitable enterprises must carefully plan their tax strategy.",
+    "synonyms": [
+      "lucrative",
+      "money-making",
+      "fruitful"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-011",
+    "word": "reconcile",
+    "type": "v",
+    "pronunciation": "/ˈrekənsaɪl/",
+    "meaning": "đối chiếu, hòa giải",
+    "example": "The accountant spent all day trying to reconcile the bank statements with the tax ledger.",
+    "synonyms": [
+      "balance",
+      "harmonize",
+      "settle",
+      "match"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  },
+  {
+    "id": "T31-012",
+    "word": "turnover",
+    "type": "n",
+    "pronunciation": "/ˈtɜːnəʊvə(r)/",
+    "meaning": "doanh số, doanh thu",
+    "example": "The total annual turnover is used to calculate the corporate tax percentage.",
+    "synonyms": [
+      "revenue",
+      "sales volume",
+      "income"
+    ],
+    "topicId": "T31",
+    "repetition": 0,
+    "interval": 0,
+    "easeFactor": 2.5,
+    "nextReviewDate": 0,
+    "level": 1
+  }
+]
